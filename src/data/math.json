@@ -1,0 +1,987 @@
+[
+  {
+    "question": "What is 2 + 2?",
+    "options": ["3", "4", "5", "6"],
+    "answer": "4"
+  },
+  {
+    "question": "What is the square root of 16?",
+    "options": ["2", "4", "8", "16"],
+    "answer": "4"
+  },
+  {
+    "question": "Solve for x: 3x + 7 = 22",
+    "options": ["3", "5", "7", "9"],
+    "answer": "5"
+  },
+  {
+    "question": "What is 15% of 200?",
+    "options": ["20", "25", "30", "35"],
+    "answer": "30"
+  },
+  {
+    "question": "What is the value of x² when x = -3?",
+    "options": ["-9", "-6", "6", "9"],
+    "answer": "9"
+  },
+  {
+    "question": "Simplify: 2(3x + 4)",
+    "options": ["5x + 4", "6x + 4", "6x + 8", "5x + 8"],
+    "answer": "6x + 8"
+  },
+  {
+    "question": "What is the slope of the line y = 3x + 2?",
+    "options": ["2", "3", "5", "3x"],
+    "answer": "3"
+  },
+  {
+    "question": "Factor: x² - 9",
+    "options": ["(x - 3)(x - 3)", "(x + 3)(x + 3)", "(x - 3)(x + 3)", "x(x - 9)"],
+    "answer": "(x - 3)(x + 3)"
+  },
+  {
+    "question": "What is the area of a circle with radius 5?",
+    "options": ["10π", "25π", "5π", "50π"],
+    "answer": "25π"
+  },
+  {
+    "question": "Solve: |x - 3| = 7",
+    "options": ["x = 4 or x = -4", "x = 10 or x = -4", "x = 10 or x = 4", "x = -10 or x = 4"],
+    "answer": "x = 10 or x = -4"
+  },
+  {
+    "question": "What is sin(30°)?",
+    "options": ["1/2", "√3/2", "√2/2", "1"],
+    "answer": "1/2"
+  },
+  {
+    "question": "What is the domain of f(x) = 1/(x-2)?",
+    "options": ["All real numbers", "x ≠ 2", "x > 2", "x < 2"],
+    "answer": "x ≠ 2"
+  },
+  {
+    "question": "Evaluate: 4³",
+    "options": ["12", "16", "64", "81"],
+    "answer": "64"
+  },
+  {
+    "question": "What is the y-intercept of y = 2x - 5?",
+    "options": ["2", "-5", "5", "-2"],
+    "answer": "-5"
+  },
+  {
+    "question": "Simplify: √50",
+    "options": ["5√2", "2√5", "10√5", "25√2"],
+    "answer": "5√2"
+  },
+  {
+    "question": "What is the sum of interior angles of a pentagon?",
+    "options": ["360°", "540°", "720°", "900°"],
+    "answer": "540°"
+  },
+  {
+    "question": "Solve for y: 2y - 8 = 4y + 2",
+    "options": ["-5", "-10", "5", "10"],
+    "answer": "-5"
+  },
+  {
+    "question": "What is cos(60°)?",
+    "options": ["1/2", "√3/2", "√2/2", "1"],
+    "answer": "1/2"
+  },
+  {
+    "question": "Factor: 2x² + 8x",
+    "options": ["2x(x + 4)", "x(2x + 8)", "2(x² + 4x)", "2x² + 8x"],
+    "answer": "2x(x + 4)"
+  },
+  {
+    "question": "What is the perimeter of a rectangle with length 8 and width 5?",
+    "options": ["13", "26", "40", "30"],
+    "answer": "26"
+  },
+  {
+    "question": "Evaluate: log₂(8)",
+    "options": ["2", "3", "4", "8"],
+    "answer": "3"
+  },
+  {
+    "question": "What is the vertex of y = x² - 4x + 3?",
+    "options": ["(2, -1)", "(2, 1)", "(-2, -1)", "(-2, 1)"],
+    "answer": "(2, -1)"
+  },
+  {
+    "question": "Simplify: (x³)²",
+    "options": ["x⁵", "x⁶", "x⁹", "2x³"],
+    "answer": "x⁶"
+  },
+  {
+    "question": "What is the distance between points (1, 2) and (4, 6)?",
+    "options": ["3", "4", "5", "7"],
+    "answer": "5"
+  },
+  {
+    "question": "Solve: x² - 5x + 6 = 0",
+    "options": ["x = 2, 3", "x = -2, -3", "x = 1, 6", "x = -1, -6"],
+    "answer": "x = 2, 3"
+  },
+  {
+    "question": "What is tan(45°)?",
+    "options": ["0", "1/2", "1", "√3"],
+    "answer": "1"
+  },
+  {
+    "question": "What is the range of f(x) = x²?",
+    "options": ["All real numbers", "x ≥ 0", "y ≥ 0", "y ≤ 0"],
+    "answer": "y ≥ 0"
+  },
+  {
+    "question": "Simplify: 3⁰",
+    "options": ["0", "1", "3", "undefined"],
+    "answer": "1"
+  },
+  {
+    "question": "What is the circumference of a circle with diameter 10?",
+    "options": ["5π", "10π", "20π", "100π"],
+    "answer": "10π"
+  },
+  {
+    "question": "Factor: x² + 7x + 12",
+    "options": ["(x + 3)(x + 4)", "(x + 2)(x + 6)", "(x - 3)(x - 4)", "(x + 1)(x + 12)"],
+    "answer": "(x + 3)(x + 4)"
+  },
+  {
+    "question": "What is the midpoint of (2, 3) and (8, 7)?",
+    "options": ["(5, 5)", "(6, 10)", "(10, 10)", "(3, 2)"],
+    "answer": "(5, 5)"
+  },
+  {
+    "question": "Solve: 3^x = 27",
+    "options": ["x = 2", "x = 3", "x = 9", "x = 81"],
+    "answer": "x = 3"
+  },
+  {
+    "question": "What is the area of a triangle with base 6 and height 8?",
+    "options": ["14", "24", "48", "28"],
+    "answer": "24"
+  },
+  {
+    "question": "Simplify: (2x²y³)²",
+    "options": ["4x⁴y⁶", "2x⁴y⁶", "4x²y³", "2x²y³"],
+    "answer": "4x⁴y⁶"
+  },
+  {
+    "question": "What is the solution to 2x + 3y = 12 when x = 3?",
+    "options": ["y = 1", "y = 2", "y = 3", "y = 6"],
+    "answer": "y = 2"
+  },
+  {
+    "question": "What is sin(90°)?",
+    "options": ["0", "1/2", "√3/2", "1"],
+    "answer": "1"
+  },
+  {
+    "question": "Factor: 4x² - 16",
+    "options": ["4(x² - 4)", "4(x - 2)(x + 2)", "(4x - 4)(x + 4)", "4x(x - 4)"],
+    "answer": "4(x - 2)(x + 2)"
+  },
+  {
+    "question": "What is the inverse of f(x) = 2x + 3?",
+    "options": ["f⁻¹(x) = (x - 3)/2", "f⁻¹(x) = (x + 3)/2", "f⁻¹(x) = 2x - 3", "f⁻¹(x) = x/2 + 3"],
+    "answer": "f⁻¹(x) = (x - 3)/2"
+  },
+  {
+    "question": "What is the volume of a cube with side length 3?",
+    "options": ["9", "18", "27", "81"],
+    "answer": "27"
+  },
+  {
+    "question": "Simplify: √(-16)",
+    "options": ["4i", "-4i", "4", "undefined in real numbers"],
+    "answer": "4i"
+  },
+  {
+    "question": "What is the discriminant of x² - 6x + 9?",
+    "options": ["-36", "0", "36", "18"],
+    "answer": "0"
+  },
+  {
+    "question": "Evaluate: 5!",
+    "options": ["25", "50", "120", "625"],
+    "answer": "120"
+  },
+  {
+    "question": "What is cos(0°)?",
+    "options": ["0", "1/2", "√3/2", "1"],
+    "answer": "1"
+  },
+  {
+    "question": "Solve: |2x - 6| = 8",
+    "options": ["x = 7 or x = -1", "x = 1 or x = 7", "x = -7 or x = 1", "x = -1 or x = -7"],
+    "answer": "x = 7 or x = -1"
+  },
+  {
+    "question": "What is the sum of the first 5 terms of the arithmetic sequence 2, 5, 8, 11, ...?",
+    "options": ["35", "40", "45", "50"],
+    "answer": "40"
+  },
+  {
+    "question": "Factor: x³ - 8",
+    "options": ["(x - 2)(x² + 2x + 4)", "(x - 2)³", "(x - 2)(x + 2)", "x(x² - 8)"],
+    "answer": "(x - 2)(x² + 2x + 4)"
+  },
+  {
+    "question": "What is the period of y = sin(2x)?",
+    "options": ["π/2", "π", "2π", "4π"],
+    "answer": "π"
+  },
+  {
+    "question": "Simplify: (3x²)(4x³)",
+    "options": ["7x⁵", "12x⁵", "12x⁶", "7x⁶"],
+    "answer": "12x⁵"
+  },
+  {
+    "question": "What is the equation of a line perpendicular to y = 2x + 1?",
+    "options": ["y = -2x + 1", "y = (1/2)x + 1", "y = -1/2x + 1", "y = 2x - 1"],
+    "answer": "y = -1/2x + 1"
+  },
+  {
+    "question": "What is the surface area of a sphere with radius 3?",
+    "options": ["36π", "18π", "12π", "9π"],
+    "answer": "36π"
+  },
+  {
+    "question": "Evaluate: ∑(i=1 to 4) i²",
+    "options": ["10", "20", "30", "100"],
+    "answer": "30"
+  },
+  {
+    "question": "What is the amplitude of y = 3sin(x)?",
+    "options": ["1", "2", "3", "π"],
+    "answer": "3"
+  },
+  {
+    "question": "Solve: log(x) + log(3) = log(12)",
+    "options": ["x = 3", "x = 4", "x = 9", "x = 36"],
+    "answer": "x = 4"
+  },
+  {
+    "question": "What is the determinant of the matrix [[2, 3], [1, 4]]?",
+    "options": ["5", "8", "11", "14"],
+    "answer": "5"
+  },
+  {
+    "question": "Factor: 6x² + 11x + 3",
+    "options": ["(2x + 1)(3x + 3)", "(6x + 3)(x + 1)", "(2x + 3)(3x + 1)", "(6x + 1)(x + 3)"],
+    "answer": "(2x + 3)(3x + 1)"
+  },
+  {
+    "question": "What is the 10th term of the geometric sequence 2, 6, 18, ...?",
+    "options": ["39366", "39204", "39366", "39204"],
+    "answer": "39366"
+  },
+  {
+    "question": "What is tan(60°)?",
+    "options": ["1/2", "√2/2", "√3", "2"],
+    "answer": "√3"
+  },
+  {
+    "question": "Simplify: (x + 3)² - (x - 3)²",
+    "options": ["12x", "6x", "18", "12"],
+    "answer": "12x"
+  },
+  {
+    "question": "What is the focus of the parabola y = x²?",
+    "options": ["(0, 1/4)", "(0, 1)", "(1/4, 0)", "(1, 0)"],
+    "answer": "(0, 1/4)"
+  },
+  {
+    "question": "Evaluate: lim(x→2) (x² - 4)/(x - 2)",
+    "options": ["0", "2", "4", "undefined"],
+    "answer": "4"
+  },
+  {
+    "question": "What is the area of a sector with radius 6 and central angle π/3?",
+    "options": ["3π", "6π", "9π", "12π"],
+    "answer": "6π"
+  },
+  {
+    "question": "Solve: e^x = 7",
+    "options": ["x = ln(7)", "x = log(7)", "x = 7", "x = e/7"],
+    "answer": "x = ln(7)"
+  },
+  {
+    "question": "What is the value of i⁴ where i is the imaginary unit?",
+    "options": ["-1", "1", "i", "-i"],
+    "answer": "1"
+  },
+  {
+    "question": "Factor: x⁴ - 16",
+    "options": ["(x² - 4)(x² + 4)", "(x - 2)(x + 2)(x² + 4)", "(x - 4)(x + 4)", "(x² - 4)²"],
+    "answer": "(x - 2)(x + 2)(x² + 4)"
+  },
+  {
+    "question": "What is the horizontal asymptote of f(x) = (2x + 1)/(x + 3)?",
+    "options": ["y = 0", "y = 1", "y = 2", "y = 3"],
+    "answer": "y = 2"
+  },
+  {
+    "question": "What is sin(π/6)?",
+    "options": ["1/2", "√2/2", "√3/2", "1"],
+    "answer": "1/2"
+  },
+  {
+    "question": "Solve the system: x + y = 5, 2x - y = 1",
+    "options": ["x = 1, y = 4", "x = 2, y = 3", "x = 3, y = 2", "x = 4, y = 1"],
+    "answer": "x = 2, y = 3"
+  },
+  {
+    "question": "What is the derivative of f(x) = x³?",
+    "options": ["x²", "3x²", "3x", "x³/3"],
+    "answer": "3x²"
+  },
+  {
+    "question": "What is the sum of an infinite geometric series with first term 4 and ratio 1/2?",
+    "options": ["6", "8", "12", "16"],
+    "answer": "8"
+  },
+  {
+    "question": "Factor: x² - 2x - 15",
+    "options": ["(x - 5)(x + 3)", "(x + 5)(x - 3)", "(x - 15)(x + 1)", "(x + 15)(x - 1)"],
+    "answer": "(x - 5)(x + 3)"
+  },
+  {
+    "question": "What is cos(π/4)?",
+    "options": ["1/2", "√2/2", "√3/2", "1"],
+    "answer": "√2/2"
+  },
+  {
+    "question": "Simplify: log₃(27) + log₃(9)",
+    "options": ["5", "6", "9", "243"],
+    "answer": "5"
+  },
+  {
+    "question": "What is the equation of the circle with center (2, -3) and radius 4?",
+    "options": ["(x - 2)² + (y + 3)² = 16", "(x + 2)² + (y - 3)² = 16", "(x - 2)² + (y + 3)² = 4", "(x + 2)² + (y - 3)² = 4"],
+    "answer": "(x - 2)² + (y + 3)² = 16"
+  },
+  {
+    "question": "What is the probability of rolling a sum of 7 with two dice?",
+    "options": ["1/6", "1/9", "1/12", "1/36"],
+    "answer": "1/6"
+  },
+  {
+    "question": "Evaluate: ∫ 2x dx",
+    "options": ["x²", "x² + C", "2x²", "2x² + C"],
+    "answer": "x² + C"
+  },
+  {
+    "question": "What is the eccentricity of a circle?",
+    "options": ["0", "1", "between 0 and 1", "greater than 1"],
+    "answer": "0"
+  },
+  {
+    "question": "Solve: √(x + 5) = 3",
+    "options": ["x = 2", "x = 4", "x = 8", "x = 14"],
+    "answer": "x = 4"
+  },
+  {
+    "question": "What is the coefficient of x² in the expansion of (x + 2)³?",
+    "options": ["3", "6", "12", "8"],
+    "answer": "12"
+  },
+  {
+    "question": "What is sec(0°)?",
+    "options": ["0", "1", "undefined", "∞"],
+    "answer": "1"
+  },
+  {
+    "question": "Factor: 9x² - 25",
+    "options": ["(3x - 5)(3x + 5)", "(9x - 25)", "(3x - 5)²", "(3x + 5)²"],
+    "answer": "(3x - 5)(3x + 5)"
+  },
+  {
+    "question": "What is the value of C(5,2)?",
+    "options": ["10", "20", "25", "120"],
+    "answer": "10"
+  },
+  {
+    "question": "What is the range of f(x) = -x² + 4?",
+    "options": ["y ≤ 4", "y ≥ 4", "y ≤ -4", "all real numbers"],
+    "answer": "y ≤ 4"
+  },
+  {
+    "question": "Solve: 4^(x+1) = 64",
+    "options": ["x = 1", "x = 2", "x = 3", "x = 4"],
+    "answer": "x = 2"
+  },
+  {
+    "question": "What is the directrix of the parabola y² = 8x?",
+    "options": ["x = -2", "x = 2", "y = -2", "y = 2"],
+    "answer": "x = -2"
+  },
+  {
+    "question": "What is sin(3π/2)?",
+    "options": ["-1", "0", "1", "undefined"],
+    "answer": "-1"
+  },
+  {
+    "question": "Factor: x³ + 27",
+    "options": ["(x + 3)(x² - 3x + 9)", "(x + 3)³", "(x + 3)(x - 3)²", "x(x² + 27)"],
+    "answer": "(x + 3)(x² - 3x + 9)"
+  },
+  {
+    "question": "What is the period of y = tan(x)?",
+    "options": ["π/2", "π", "2π", "4π"],
+    "answer": "π"
+  },
+  {
+    "question": "Simplify: (x²y³)/(xy²)",
+    "options": ["xy", "x²y", "xy³", "x²y²"],
+    "answer": "xy"
+  },
+  {
+    "question": "What is the vertex form of y = 2x² - 8x + 6?",
+    "options": ["y = 2(x - 2)² - 2", "y = 2(x + 2)² - 2", "y = 2(x - 2)² + 2", "y = 2(x + 2)² + 2"],
+    "answer": "y = 2(x - 2)² - 2"
+  },
+  {
+    "question": "What is cot(45°)?",
+    "options": ["0", "1", "√2", "undefined"],
+    "answer": "1"
+  },
+  {
+    "question": "Evaluate: P(6,3)",
+    "options": ["18", "20", "120", "720"],
+    "answer": "120"
+  },
+  {
+    "question": "What is the sum of the angles in a hexagon?",
+    "options": ["540°", "720°", "900°", "1080°"],
+    "answer": "720°"
+  },
+  {
+    "question": "Solve: x² + 4x + 4 = 0",
+    "options": ["x = -2", "x = 2", "x = ±2", "no real solution"],
+    "answer": "x = -2"
+  },
+  {
+    "question": "What is the magnitude of the vector (3, 4)?",
+    "options": ["5", "7", "12", "25"],
+    "answer": "5"
+  },
+  {
+    "question": "What is ln(e²)?",
+    "options": ["1", "2", "e", "e²"],
+    "answer": "2"
+  },
+  {
+    "question": "Factor: 2x³ - 16x",
+    "options": ["2x(x² - 8)", "2x(x - 4)(x + 4)", "2x(x - 2)(x + 2)", "2x(x² - 16)"],
+    "answer": "2x(x - 2√2)(x + 2√2)"
+  },
+  {
+    "question": "What is the asymptote of f(x) = 1/x?",
+    "options": ["x = 0, y = 0", "x = 1, y = 1", "x = 0, y = 1", "x = 1, y = 0"],
+    "answer": "x = 0, y = 0"
+  },
+  {
+    "question": "What is cos(π/3)?",
+    "options": ["1/2", "√2/2", "√3/2", "1"],
+    "answer": "1/2"
+  },
+  {
+    "question": "Solve: 5^(2x) = 125",
+    "options": ["x = 1", "x = 1.5", "x = 2", "x = 3"],
+    "answer": "x = 1.5"
+  },
+  {
+    "question": "What is the area of an ellipse with semi-major axis 5 and semi-minor axis 3?",
+    "options": ["15π", "30π", "8π", "15"],
+    "answer": "15π"
+  },
+  {
+    "question": "What is the derivative of f(x) = sin(x)?",
+    "options": ["cos(x)", "-cos(x)", "sin(x)", "-sin(x)"],
+    "answer": "cos(x)"
+  },
+  {
+    "question": "Factor: x⁴ - 1",
+    "options": ["(x² - 1)(x² + 1)", "(x - 1)(x + 1)(x² + 1)", "(x - 1)⁴", "(x² - 1)²"],
+    "answer": "(x - 1)(x + 1)(x² + 1)"
+  },
+  {
+    "question": "What is the standard deviation of the data set {2, 4, 6, 8}?",
+    "options": ["2", "√5", "5", "10"],
+    "answer": "√5"
+  },
+  {
+    "question": "What is sin(2π/3)?",
+    "options": ["1/2", "√2/2", "√3/2", "-√3/2"],
+    "answer": "√3/2"
+  },
+  {
+    "question": "Solve: log₄(x) = 3",
+    "options": ["x = 12", "x = 64", "x = 81", "x = 256"],
+    "answer": "x = 64"
+  },
+  {
+    "question": "What is the equation of the line passing through (1, 2) and (3, 8)?",
+    "options": ["y = 3x - 1", "y = 2x", "y = 3x + 1", "y = x + 1"],
+    "answer": "y = 3x - 1"
+  },
+  {
+    "question": "What is the volume of a cone with radius 3 and height 4?",
+    "options": ["12π", "16π", "36π", "48π"],
+    "answer": "12π"
+  },
+  {
+    "question": "What is csc(90°)?",
+    "options": ["0", "1", "undefined", "∞"],
+    "answer": "1"
+  },
+  {
+    "question": "Factor: 3x² - 12x + 12",
+    "options": ["3(x - 2)²", "3(x + 2)²", "(3x - 6)²", "3(x² - 4x + 4)"],
+    "answer": "3(x - 2)²"
+  },
+  {
+    "question": "What is the mean of the data set {10, 20, 30, 40, 50}?",
+    "options": ["25", "30", "35", "40"],
+    "answer": "30"
+  },
+  {
+    "question": "What is tan(π/4)?",
+    "options": ["1/2", "√2/2", "1", "√3"],
+    "answer": "1"
+  },
+  {
+    "question": "Solve: |x + 2| = |x - 4|",
+    "options": ["x = 0", "x = 1", "x = 2", "x = 3"],
+    "answer": "x = 1"
+  },
+  {
+    "question": "What is the 5th term of the arithmetic sequence with first term 3 and common difference 4?",
+    "options": ["15", "19", "23", "27"],
+    "answer": "19"
+  },
+  {
+    "question": "What is the integral of f(x) = 3x²?",
+    "options": ["x³", "x³ + C", "3x³", "x³ + C"],
+    "answer": "x³ + C"
+  },
+  {
+    "question": "Factor: x² + 6x + 9",
+    "options": ["(x + 3)²", "(x - 3)²", "(x + 9)(x + 1)", "(x + 6)(x + 1)"],
+    "answer": "(x + 3)²"
+  },
+  {
+    "question": "What is cos(π/2)?",
+    "options": ["-1", "0", "1", "undefined"],
+    "answer": "0"
+  },
+  {
+    "question": "Solve: 2^x = 1/8",
+    "options": ["x = -2", "x = -3", "x = 1/8", "x = 8"],
+    "answer": "x = -3"
+  },
+  {
+    "question": "What is the distance from point (0, 0) to line 3x + 4y = 10?",
+    "options": ["1", "2", "3", "4"],
+    "answer": "2"
+  },
+  {
+    "question": "What is the mode of the data set {2, 3, 3, 4, 5, 5, 5}?",
+    "options": ["3", "4", "5", "no mode"],
+    "answer": "5"
+  },
+  {
+    "question": "What is sin(π)?",
+    "options": ["-1", "0", "1", "undefined"],
+    "answer": "0"
+  },
+  {
+    "question": "Factor: 4x² + 12x + 9",
+    "options": ["(2x + 3)²", "(4x + 3)²", "(2x + 9)(2x + 1)", "(4x + 9)(x + 1)"],
+    "answer": "(2x + 3)²"
+  },
+  {
+    "question": "What is the sum of the roots of x² - 7x + 12 = 0?",
+    "options": ["5", "7", "12", "-7"],
+    "answer": "7"
+  },
+  {
+    "question": "What is tan(π/3)?",
+    "options": ["1/2", "√2/2", "√3", "2"],
+    "answer": "√3"
+  },
+  {
+    "question": "Solve: (x - 2)² = 16",
+    "options": ["x = 6 or x = -2", "x = 4 or x = 0", "x = 18 or x = -14", "x = 2 or x = -2"],
+    "answer": "x = 6 or x = -2"
+  },
+  {
+    "question": "What is the area of a trapezoid with bases 6 and 10 and height 4?",
+    "options": ["32", "40", "64", "24"],
+    "answer": "32"
+  },
+  {
+    "question": "What is the derivative of f(x) = e^x?",
+    "options": ["e^x", "xe^x", "e", "1"],
+    "answer": "e^x"
+  },
+  {
+    "question": "Factor: x³ - x",
+    "options": ["x(x² - 1)", "x(x - 1)(x + 1)", "x(x - 1)²", "(x - 1)(x² + 1)"],
+    "answer": "x(x - 1)(x + 1)"
+  },
+  {
+    "question": "What is the median of {1, 3, 5, 7, 9, 11}?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "6"
+  },
+  {
+    "question": "What is cos(3π/2)?",
+    "options": ["-1", "0", "1", "undefined"],
+    "answer": "0"
+  },
+  {
+    "question": "Solve: ln(x) = 2",
+    "options": ["x = 2", "x = e²", "x = 2e", "x = log(2)"],
+    "answer": "x = e²"
+  },
+  {
+    "question": "What is the length of the arc with radius 5 and central angle π/2?",
+    "options": ["5π/4", "5π/2", "5π", "10π"],
+    "answer": "5π/2"
+  },
+  {
+    "question": "What is the value of 8^(2/3)?",
+    "options": ["2", "4", "8", "16"],
+    "answer": "4"
+  },
+  {
+    "question": "Factor: x² - 10x + 25",
+    "options": ["(x - 5)²", "(x + 5)²", "(x - 25)(x + 1)", "(x - 10)(x + 1)"],
+    "answer": "(x - 5)²"
+  },
+  {
+    "question": "What is the range of f(x) = |x|?",
+    "options": ["y ≥ 0", "y ≤ 0", "all real numbers", "x ≥ 0"],
+    "answer": "y ≥ 0"
+  },
+  {
+    "question": "What is sin(5π/6)?",
+    "options": ["1/2", "-1/2", "√3/2", "-√3/2"],
+    "answer": "1/2"
+  },
+  {
+    "question": "Solve: x³ = 64",
+    "options": ["x = 4", "x = 8", "x = 16", "x = 64"],
+    "answer": "x = 4"
+  },
+  {
+    "question": "What is the equation of the parabola with vertex (0,0) and focus (0,2)?",
+    "options": ["x² = 8y", "y² = 8x", "x² = 4y", "y² = 4x"],
+    "answer": "x² = 8y"
+  },
+  {
+    "question": "What is the slope of a line perpendicular to 3x - 4y = 12?",
+    "options": ["3/4", "-3/4", "4/3", "-4/3"],
+    "answer": "-4/3"
+  },
+  {
+    "question": "Factor: 25x² - 49",
+    "options": ["(5x - 7)(5x + 7)", "(25x - 49)", "(5x - 7)²", "(5x + 7)²"],
+    "answer": "(5x - 7)(5x + 7)"
+  },
+  {
+    "question": "What is the probability of getting exactly 2 heads in 3 coin flips?",
+    "options": ["1/4", "3/8", "1/2", "5/8"],
+    "answer": "3/8"
+  },
+  {
+    "question": "What is tan(3π/4)?",
+    "options": ["-1", "0", "1", "undefined"],
+    "answer": "-1"
+  },
+  {
+    "question": "Solve: √(2x + 3) = 5",
+    "options": ["x = 11", "x = 14", "x = 22", "x = 28"],
+    "answer": "x = 11"
+  },
+  {
+    "question": "What is the coefficient of x³ in the expansion of (2x + 1)⁴?",
+    "options": ["8", "16", "24", "32"],
+    "answer": "32"
+  },
+  {
+    "question": "What is the domain of f(x) = √(x - 3)?",
+    "options": ["x ≥ 3", "x > 3", "x ≤ 3", "all real numbers"],
+    "answer": "x ≥ 3"
+  },
+  {
+    "question": "What is cos(7π/6)?",
+    "options": ["-√3/2", "-1/2", "1/2", "√3/2"],
+    "answer": "-√3/2"
+  },
+  {
+    "question": "Solve: 3^(x-1) = 9",
+    "options": ["x = 2", "x = 3", "x = 4", "x = 9"],
+    "answer": "x = 3"
+  },
+  {
+    "question": "What is the surface area of a cylinder with radius 2 and height 5?",
+    "options": ["14π", "18π", "20π", "28π"],
+    "answer": "28π"
+  },
+  {
+    "question": "What is the value of i³ where i is the imaginary unit?",
+    "options": ["-i", "i", "-1", "1"],
+    "answer": "-i"
+  },
+  {
+    "question": "Factor: x⁴ - 81",
+    "options": ["(x² - 9)(x² + 9)", "(x - 3)(x + 3)(x² + 9)", "(x - 9)(x + 9)", "(x² - 3)²"],
+    "answer": "(x - 3)(x + 3)(x² + 9)"
+  },
+  {
+    "question": "What is the vertical asymptote of f(x) = 1/(x + 4)?",
+    "options": ["x = -4", "x = 4", "y = -4", "y = 4"],
+    "answer": "x = -4"
+  },
+  {
+    "question": "What is sin(4π/3)?",
+    "options": ["-√3/2", "-1/2", "1/2", "√3/2"],
+    "answer": "-√3/2"
+  },
+  {
+    "question": "Solve: |3x - 6| = 9",
+    "options": ["x = 5 or x = -1", "x = 1 or x = -5", "x = 3 or x = -3", "x = 9 or x = -3"],
+    "answer": "x = 5 or x = -1"
+  },
+  {
+    "question": "What is the sum of the first 10 positive integers?",
+    "options": ["45", "50", "55", "100"],
+    "answer": "55"
+  },
+  {
+    "question": "What is the derivative of f(x) = ln(x)?",
+    "options": ["1/x", "x", "ln(x)", "e^x"],
+    "answer": "1/x"
+  },
+  {
+    "question": "Factor: 6x² - 24x + 24",
+    "options": ["6(x - 2)²", "6(x + 2)²", "6(x - 4)(x + 1)", "6(x² - 4x + 4)"],
+    "answer": "6(x - 2)²"
+  },
+  {
+    "question": "What is the period of y = cos(3x)?",
+    "options": ["π/3", "2π/3", "π", "2π"],
+    "answer": "2π/3"
+  },
+  {
+    "question": "What is tan(0°)?",
+    "options": ["-1", "0", "1", "undefined"],
+    "answer": "0"
+  },
+  {
+    "question": "Solve: x² - 8x + 16 = 0",
+    "options": ["x = 4", "x = ±4", "x = 8", "x = ±8"],
+    "answer": "x = 4"
+  },
+  {
+    "question": "What is the area of a regular hexagon with side length 6?",
+    "options": ["54√3", "108√3", "36√3", "72√3"],
+    "answer": "54√3"
+  },
+  {
+    "question": "What is the value of log₅(125)?",
+    "options": ["2", "3", "5", "25"],
+    "answer": "3"
+  },
+  {
+    "question": "What is cos(5π/6)?",
+    "options": ["-√3/2", "-1/2", "1/2", "√3/2"],
+    "answer": "-√3/2"
+  },
+  {
+    "question": "Solve: 7^x = 1/49",
+    "options": ["x = -2", "x = -1", "x = 1/7", "x = 7"],
+    "answer": "x = -2"
+  },
+  {
+    "question": "What is the equation of the ellipse with center (0,0), a=5, and b=3?",
+    "options": ["x²/25 + y²/9 = 1", "x²/9 + y²/25 = 1", "x²/5 + y²/3 = 1", "x²/3 + y²/5 = 1"],
+    "answer": "x²/25 + y²/9 = 1"
+  },
+  {
+    "question": "What is the 6th term in the binomial expansion of (x + y)⁸?",
+    "options": ["56x³y⁵", "56x⁵y³", "70x³y⁵", "70x⁵y³"],
+    "answer": "56x³y⁵"
+  },
+  {
+    "question": "What is sin(11π/6)?",
+    "options": ["-1/2", "-√3/2", "1/2", "√3/2"],
+    "answer": "-1/2"
+  },
+  {
+    "question": "Solve: log₂(x - 1) = 4",
+    "options": ["x = 15", "x = 16", "x = 17", "x = 32"],
+    "answer": "x = 17"
+  },
+  {
+    "question": "What is the volume of a pyramid with base area 12 and height 9?",
+    "options": ["36", "54", "108", "324"],
+    "answer": "36"
+  },
+  {
+    "question": "What is the value of cot(π/2)?",
+    "options": ["-1", "0", "1", "undefined"],
+    "answer": "0"
+  },
+  {
+    "question": "Factor: x³ + 8x² + 16x",
+    "options": ["x(x + 4)²", "x(x² + 8x + 16)", "x(x + 2)²", "x(x + 8)(x + 2)"],
+    "answer": "x(x + 4)²"
+  },
+  {
+    "question": "What is the variance of the data set {2, 4, 6, 8}?",
+    "options": ["2", "4", "5", "√5"],
+    "answer": "5"
+  },
+  {
+    "question": "What is tan(5π/6)?",
+    "options": ["-√3/3", "-√3", "√3/3", "√3"],
+    "answer": "-√3/3"
+  },
+  {
+    "question": "Solve: (x + 3)² - 4 = 0",
+    "options": ["x = -1 or x = -5", "x = 1 or x = 5", "x = -1 or x = 5", "x = 1 or x = -5"],
+    "answer": "x = -1 or x = -5"
+  },
+  {
+    "question": "What is the 8th term of the geometric sequence 1, 3, 9, 27, ...?",
+    "options": ["729", "2187", "6561", "19683"],
+    "answer": "2187"
+  },
+  {
+    "question": "What is the integral of f(x) = cos(x)?",
+    "options": ["sin(x) + C", "-sin(x) + C", "cos(x) + C", "-cos(x) + C"],
+    "answer": "sin(x) + C"
+  },
+  {
+    "question": "Factor: 8x³ - 27",
+    "options": ["(2x - 3)(4x² + 6x + 9)", "(2x - 3)³", "(2x - 3)(2x + 3)", "8x(x² - 27/8)"],
+    "answer": "(2x - 3)(4x² + 6x + 9)"
+  },
+  {
+    "question": "What is the amplitude of y = -2cos(x)?",
+    "options": ["-2", "2", "1", "-1"],
+    "answer": "2"
+  },
+  {
+    "question": "What is cos(2π/3)?",
+    "options": ["-1/2", "-√3/2", "1/2", "√3/2"],
+    "answer": "-1/2"
+  },
+  {
+    "question": "Solve: 9^x = 1/27",
+    "options": ["x = -3/2", "x = -2/3", "x = 2/3", "x = 3/2"],
+    "answer": "x = -3/2"
+  },
+  {
+    "question": "What is the equation of the hyperbola with center (0,0), a=3, and b=4?",
+    "options": ["x²/9 - y²/16 = 1", "x²/16 - y²/9 = 1", "x²/3 - y²/4 = 1", "x²/4 - y²/3 = 1"],
+    "answer": "x²/9 - y²/16 = 1"
+  },
+  {
+    "question": "What is the sum of the coefficients in the expansion of (2x + 3y)⁴?",
+    "options": ["16", "81", "625", "1296"],
+    "answer": "625"
+  },
+  {
+    "question": "What is sin(7π/4)?",
+    "options": ["-√2/2", "-1/2", "1/2", "√2/2"],
+    "answer": "-√2/2"
+  },
+  {
+    "question": "Solve: log(x) + log(x - 3) = 1",
+    "options": ["x = 4", "x = 5", "x = 6", "x = 10"],
+    "answer": "x = 5"
+  },
+  {
+    "question": "What is the lateral surface area of a cone with radius 3 and slant height 5?",
+    "options": ["15π", "30π", "45π", "75π"],
+    "answer": "15π"
+  },
+  {
+    "question": "What is the value of sec(60°)?",
+    "options": ["1/2", "2", "√3", "2/√3"],
+    "answer": "2"
+  },
+  {
+    "question": "Factor: x⁴ + 4x² + 4",
+    "options": ["(x² + 2)²", "(x + 2)⁴", "(x² + 4)", "cannot be factored"],
+    "answer": "(x² + 2)²"
+  },
+  {
+    "question": "What is the interquartile range of {1, 3, 5, 7, 9, 11, 13}?",
+    "options": ["4", "6", "8", "12"],
+    "answer": "6"
+  },
+  {
+    "question": "What is tan(7π/6)?",
+    "options": ["√3/3", "√3", "-√3/3", "-√3"],
+    "answer": "√3/3"
+  },
+  {
+    "question": "Solve: x⁴ - 16 = 0",
+    "options": ["x = ±2", "x = ±4", "x = ±2, ±2i", "x = ±16"],
+    "answer": "x = ±2"
+  },
+  {
+    "question": "What is the area under y = x from x = 0 to x = 4?",
+    "options": ["4", "8", "12", "16"],
+    "answer": "8"
+  },
+  {
+    "question": "What is the derivative of f(x) = x⁴?",
+    "options": ["x³", "4x³", "4x", "x⁴/4"],
+    "answer": "4x³"
+  },
+  {
+    "question": "Factor: 12x² - 27",
+    "options": ["3(4x² - 9)", "3(2x - 3)(2x + 3)", "12(x² - 27/12)", "3(2x - 3)²"],
+    "answer": "3(2x - 3)(2x + 3)"
+  },
+  {
+    "question": "What is the period of y = sin(x/2)?",
+    "options": ["π", "2π", "4π", "π/2"],
+    "answer": "4π"
+  },
+  {
+    "question": "What is cos(4π/3)?",
+    "options": ["-1/2", "-√3/2", "1/2", "√3/2"],
+    "answer": "-1/2"
+  },
+  {
+    "question": "Solve: 16^(x/2) = 8",
+    "options": ["x = 1", "x = 1.5", "x = 2", "x = 3"],
+    "answer": "x = 1.5"
+  },
+  {
+    "question": "What is the equation of the line tangent to y = x² at x = 2?",
+    "options": ["y = 4x - 4", "y = 2x", "y = 4x", "y = x + 2"],
+    "answer": "y = 4x - 4"
+  },
+  {
+    "question": "What is the value of C(8,3)?",
+    "options": ["24", "56", "168", "336"],
+    "answer": "56"
+  },
+  {
+    "question": "What is sin(π/3)?",
+    "options": ["1/2", "√2/2", "√3/2", "1"],
+    "answer": "√3/2"
+  }
+]

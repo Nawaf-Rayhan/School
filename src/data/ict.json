@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "question": "What does CPU stand for?",
+    "options": ["Central Processing Unit", "Central Program Utility", "Computer Processing Unit", "Central Peripheral Unit"],
+    "answer": "Central Processing Unit"
+  },
+  {
+    "id": 2,
+    "question": "Which component is known as the brain of the computer?",
+    "options": ["RAM", "CPU", "Hard Drive", "Motherboard"],
+    "answer": "CPU"
+  },
+  {
+    "id": 3,
+    "question": "What does RAM stand for?",
+    "options": ["Random Access Memory", "Read Access Memory", "Read Apply Memory", "Random Apply Memory"],
+    "answer": "Random Access Memory"
+  },
+  {
+    "id": 4,
+    "question": "What is the purpose of an operating system?",
+    "options": ["Managing hardware and software resources", "Only running applications", "Storing data", "Playing games"],
+    "answer": "Managing hardware and software resources"
+  },
+  {
+    "id": 5,
+    "question": "Which of these is not an operating system?",
+    "options": ["Excel", "Windows", "Linux", "macOS"],
+    "answer": "Excel"
+  },
+  {
+    "id": 6,
+    "question": "What does GPU stand for?",
+    "options": ["Graphics Processing Unit", "General Processing Unit", "Game Processing Unit", "Graphics Program Unit"],
+    "answer": "Graphics Processing Unit"
+  },
+  {
+    "id": 7,
+    "question": "Which storage device is fastest?",
+    "options": ["SSD", "HDD", "CD-ROM", "Floppy Disk"],
+    "answer": "SSD"
+  },
+  {
+    "id": 8,
+    "question": "What does HTML stand for?",
+    "options": ["HyperText Markup Language", "High Tech Modern Language", "Home Tool Markup Language", "Hyperlink and Text Markup Language"],
+    "answer": "HyperText Markup Language"
+  },
+  {
+    "id": 9,
+    "question": "Which programming language is known for web development?",
+    "options": ["JavaScript", "Assembly", "COBOL", "Fortran"],
+    "answer": "JavaScript"
+  },
+  {
+    "id": 10,
+    "question": "What does URL stand for?",
+    "options": ["Uniform Resource Locator", "Universal Resource Locator", "Uniform Reference Link", "Universal Reference Link"],
+    "answer": "Uniform Resource Locator"
+  },
+  {
+    "id": 11,
+    "question": "Which protocol is used for secure web browsing?",
+    "options": ["HTTPS", "HTTP", "FTP", "SMTP"],
+    "answer": "HTTPS"
+  },
+  {
+    "id": 12,
+    "question": "What is the binary representation of decimal 8?",
+    "options": ["1000", "1001", "1010", "1100"],
+    "answer": "1000"
+  },
+  {
+    "id": 13,
+    "question": "Which company developed Java?",
+    "options": ["Sun Microsystems", "Microsoft", "Apple", "IBM"],
+    "answer": "Sun Microsystems"
+  },
+  {
+    "id": 14,
+    "question": "What does SQL stand for?",
+    "options": ["Structured Query Language", "Simple Query Language", "Standard Query Language", "System Query Language"],
+    "answer": "Structured Query Language"
+  },
+  {
+    "id": 15,
+    "question": "Which data structure follows LIFO principle?",
+    "options": ["Stack", "Queue", "Array", "Linked List"],
+    "answer": "Stack"
+  },
+  {
+    "id": 16,
+    "question": "What is the maximum value of a byte?",
+    "options": ["255", "256", "127", "128"],
+    "answer": "255"
+  },
+  {
+    "id": 17,
+    "question": "Which sorting algorithm has the best average time complexity?",
+    "options": ["Quick Sort", "Bubble Sort", "Selection Sort", "Insertion Sort"],
+    "answer": "Quick Sort"
+  },
+  {
+    "id": 18,
+    "question": "What does API stand for?",
+    "options": ["Application Programming Interface", "Advanced Programming Interface", "Application Program Interface", "Advanced Program Interface"],
+    "answer": "Application Programming Interface"
+  },
+  {
+    "id": 19,
+    "question": "Which layer of the OSI model handles routing?",
+    "options": ["Network Layer", "Transport Layer", "Data Link Layer", "Physical Layer"],
+    "answer": "Network Layer"
+  },
+  {
+    "id": 20,
+    "question": "What is the default port for HTTP?",
+    "options": ["80", "443", "21", "25"],
+    "answer": "80"
+  },
+  {
+    "id": 21,
+    "question": "Which programming paradigm does Java primarily support?",
+    "options": ["Object-Oriented", "Functional", "Procedural", "Logic"],
+    "answer": "Object-Oriented"
+  },
+  {
+    "id": 22,
+    "question": "What does CSS stand for?",
+    "options": ["Cascading Style Sheets", "Computer Style Sheets", "Creative Style Sheets", "Cascading System Sheets"],
+    "answer": "Cascading Style Sheets"
+  },
+  {
+    "id": 23,
+    "question": "Which database type is MongoDB?",
+    "options": ["NoSQL", "Relational", "Hierarchical", "Network"],
+    "answer": "NoSQL"
+  },
+  {
+    "id": 24,
+    "question": "What is the time complexity of binary search?",
+    "options": ["O(log n)", "O(n)", "O(n²)", "O(1)"],
+    "answer": "O(log n)"
+  },
+  {
+    "id": 25,
+    "question": "Which protocol is used for email transfer?",
+    "options": ["SMTP", "HTTP", "FTP", "TCP"],
+    "answer": "SMTP"
+  },
+  {
+    "id": 26,
+    "question": "What does IDE stand for?",
+    "options": ["Integrated Development Environment", "Internet Development Environment", "Internal Development Environment", "Interactive Development Environment"],
+    "answer": "Integrated Development Environment"
+  },
+  {
+    "id": 27,
+    "question": "Which data structure follows FIFO principle?",
+    "options": ["Queue", "Stack", "Tree", "Graph"],
+    "answer": "Queue"
+  },
+  {
+    "id": 28,
+    "question": "What is the hexadecimal representation of decimal 15?",
+    "options": ["F", "E", "10", "A"],
+    "answer": "F"
+  },
+  {
+    "id": 29,
+    "question": "Which company created the C programming language?",
+    "options": ["Bell Labs", "Microsoft", "IBM", "Intel"],
+    "answer": "Bell Labs"
+  },
+  {
+    "id": 30,
+    "question": "What does LAN stand for?",
+    "options": ["Local Area Network", "Large Area Network", "Linear Area Network", "Long Area Network"],
+    "answer": "Local Area Network"
+  },
+  {
+    "id": 31,
+    "question": "Which algorithm is used for shortest path in weighted graphs?",
+    "options": ["Dijkstra's Algorithm", "Bubble Sort", "Binary Search", "Linear Search"],
+    "answer": "Dijkstra's Algorithm"
+  },
+  {
+    "id": 32,
+    "question": "What is the default port for HTTPS?",
+    "options": ["443", "80", "21", "22"],
+    "answer": "443"
+  },
+  {
+    "id": 33,
+    "question": "Which programming language is used for iOS development?",
+    "options": ["Swift", "Java", "C#", "Python"],
+    "answer": "Swift"
+  },
+  {
+    "id": 34,
+    "question": "What does XML stand for?",
+    "options": ["eXtensible Markup Language", "eXtra Markup Language", "eXecutable Markup Language", "eXternal Markup Language"],
+    "answer": "eXtensible Markup Language"
+  },
+  {
+    "id": 35,
+    "question": "Which is not a valid IP address?",
+    "options": ["256.1.1.1", "192.168.1.1", "10.0.0.1", "172.16.0.1"],
+    "answer": "256.1.1.1"
+  },
+  {
+    "id": 36,
+    "question": "What is the primary function of a compiler?",
+    "options": ["Translate source code to machine code", "Execute programs", "Debug programs", "Store data"],
+    "answer": "Translate source code to machine code"
+  },
+  {
+    "id": 37,
+    "question": "Which data type can store decimal numbers in most programming languages?",
+    "options": ["Float", "Integer", "Character", "Boolean"],
+    "answer": "Float"
+  },
+  {
+    "id": 38,
+    "question": "What does DNS stand for?",
+    "options": ["Domain Name System", "Data Name System", "Dynamic Name System", "Direct Name System"],
+    "answer": "Domain Name System"
+  },
+  {
+    "id": 39,
+    "question": "Which is the most commonly used database management system?",
+    "options": ["MySQL", "Oracle", "PostgreSQL", "SQLite"],
+    "answer": "MySQL"
+  },
+  {
+    "id": 40,
+    "question": "What is the base of the binary number system?",
+    "options": ["2", "8", "10", "16"],
+    "answer": "2"
+  },
+  {
+    "id": 41,
+    "question": "Which programming language is known for artificial intelligence?",
+    "options": ["Python", "Assembly", "COBOL", "Pascal"],
+    "answer": "Python"
+  },
+  {
+    "id": 42,
+    "question": "What does TCP stand for?",
+    "options": ["Transmission Control Protocol", "Transfer Control Protocol", "Transport Control Protocol", "Technical Control Protocol"],
+    "answer": "Transmission Control Protocol"
+  },
+  {
+    "id": 43,
+    "question": "Which is not a programming language?",
+    "options": ["Photoshop", "Python", "Java", "C++"],
+    "answer": "Photoshop"
+  },
+  {
+    "id": 44,
+    "question": "What is the smallest unit of data in a computer?",
+    "options": ["Bit", "Byte", "Nibble", "Word"],
+    "answer": "Bit"
+  },
+  {
+    "id": 45,
+    "question": "Which company developed the Android operating system?",
+    "options": ["Google", "Apple", "Microsoft", "Samsung"],
+    "answer": "Google"
+  },
+  {
+    "id": 46,
+    "question": "What does HTTP stand for?",
+    "options": ["HyperText Transfer Protocol", "High Transfer Text Protocol", "HyperText Transport Protocol", "High Tech Transfer Protocol"],
+    "answer": "HyperText Transfer Protocol"
+  },
+  {
+    "id": 47,
+    "question": "Which search algorithm is most efficient for sorted arrays?",
+    "options": ["Binary Search", "Linear Search", "Hash Search", "Tree Search"],
+    "answer": "Binary Search"
+  },
+  {
+    "id": 48,
+    "question": "What is the maximum number of characters in an IPv4 address?",
+    "options": ["15", "12", "16", "20"],
+    "answer": "15"
+  },
+  {
+    "id": 49,
+    "question": "Which programming language is primarily used for web backends?",
+    "options": ["PHP", "HTML", "CSS", "XML"],
+    "answer": "PHP"
+  },
+  {
+    "id": 50,
+    "question": "What does BIOS stand for?",
+    "options": ["Basic Input/Output System", "Binary Input/Output System", "Basic Internal Operating System", "Binary Internal Operating System"],
+    "answer": "Basic Input/Output System"
+  },
+  {
+    "id": 51,
+    "question": "Which data structure is best for implementing recursion?",
+    "options": ["Stack", "Queue", "Array", "Hash Table"],
+    "answer": "Stack"
+  },
+  {
+    "id": 52,
+    "question": "What is the decimal value of binary 1010?",
+    "options": ["10", "8", "12", "6"],
+    "answer": "10"
+  },
+  {
+    "id": 53,
+    "question": "Which programming language was developed by Microsoft?",
+    "options": ["C#", "Java", "Python", "Ruby"],
+    "answer": "C#"
+  },
+  {
+    "id": 54,
+    "question": "What does VPN stand for?",
+    "options": ["Virtual Private Network", "Very Private Network", "Visual Private Network", "Verified Private Network"],
+    "answer": "Virtual Private Network"
+  },
+  {
+    "id": 55,
+    "question": "Which is not a type of computer memory?",
+    "options": ["CPU", "RAM", "ROM", "Cache"],
+    "answer": "CPU"
+  },
+  {
+    "id": 56,
+    "question": "What is the primary purpose of a database index?",
+    "options": ["Speed up data retrieval", "Store more data", "Encrypt data", "Backup data"],
+    "answer": "Speed up data retrieval"
+  },
+  {
+    "id": 57,
+    "question": "Which protocol is used for file transfer?",
+    "options": ["FTP", "HTTP", "SMTP", "DNS"],
+    "answer": "FTP"
+  },
+  {
+    "id": 58,
+    "question": "What does GUI stand for?",
+    "options": ["Graphical User Interface", "General User Interface", "Global User Interface", "Guided User Interface"],
+    "answer": "Graphical User Interface"
+  },
+  {
+    "id": 59,
+    "question": "Which sorting algorithm is stable?",
+    "options": ["Merge Sort", "Quick Sort", "Heap Sort", "Selection Sort"],
+    "answer": "Merge Sort"
+  },
+  {
+    "id": 60,
+    "question": "What is the base of the hexadecimal number system?",
+    "options": ["16", "2", "8", "10"],
+    "answer": "16"
+  },
+  {
+    "id": 61,
+    "question": "Which company created JavaScript?",
+    "options": ["Netscape", "Microsoft", "Google", "Apple"],
+    "answer": "Netscape"
+  },
+  {
+    "id": 62,
+    "question": "What does WAN stand for?",
+    "options": ["Wide Area Network", "Wireless Area Network", "World Area Network", "Web Area Network"],
+    "answer": "Wide Area Network"
+  },
+  {
+    "id": 63,
+    "question": "Which is not a cloud service model?",
+    "options": ["DaaS", "SaaS", "PaaS", "IaaS"],
+    "answer": "DaaS"
+  },
+  {
+    "id": 64,
+    "question": "What is the time complexity of bubble sort in worst case?",
+    "options": ["O(n²)", "O(n)", "O(log n)", "O(1)"],
+    "answer": "O(n²)"
+  },
+  {
+    "id": 65,
+    "question": "Which programming language is used for Android development?",
+    "options": ["Kotlin", "Swift", "C#", "Ruby"],
+    "answer": "Kotlin"
+  },
+  {
+    "id": 66,
+    "question": "What does JSON stand for?",
+    "options": ["JavaScript Object Notation", "Java Standard Object Notation", "JavaScript Oriented Notation", "Java Simple Object Notation"],
+    "answer": "JavaScript Object Notation"
+  },
+  {
+    "id": 67,
+    "question": "Which is the fastest memory in computer hierarchy?",
+    "options": ["Registers", "Cache", "RAM", "Hard Disk"],
+    "answer": "Registers"
+  },
+  {
+    "id": 68,
+    "question": "What is the primary function of an interpreter?",
+    "options": ["Execute code line by line", "Compile entire program", "Store data", "Debug programs"],
+    "answer": "Execute code line by line"
+  },
+  {
+    "id": 69,
+    "question": "Which database concept ensures data integrity?",
+    "options": ["ACID properties", "Indexing", "Normalization", "Replication"],
+    "answer": "ACID properties"
+  },
+  {
+    "id": 70,
+    "question": "What does IP stand for in networking?",
+    "options": ["Internet Protocol", "Internal Protocol", "International Protocol", "Interactive Protocol"],
+    "answer": "Internet Protocol"
+  },
+  {
+    "id": 71,
+    "question": "Which is not a valid HTML tag?",
+    "options": ["<hello>", "<div>", "<span>", "<p>"],
+    "answer": "<hello>"
+  },
+  {
+    "id": 72,
+    "question": "What is the maximum value that can be stored in 8 bits?",
+    "options": ["255", "256", "127", "128"],
+    "answer": "255"
+  },
+  {
+    "id": 73,
+    "question": "Which programming language is known for its use in data science?",
+    "options": ["R", "Assembly", "COBOL", "Fortran"],
+    "answer": "R"
+  },
+  {
+    "id": 74,
+    "question": "What does SMTP stand for?",
+    "options": ["Simple Mail Transfer Protocol", "Secure Mail Transfer Protocol", "Standard Mail Transfer Protocol", "System Mail Transfer Protocol"],
+    "answer": "Simple Mail Transfer Protocol"
+  },
+  {
+    "id": 75,
+    "question": "Which is not a type of software testing?",
+    "options": ["Compilation Testing", "Unit Testing", "Integration Testing", "System Testing"],
+    "answer": "Compilation Testing"
+  },
+  {
+    "id": 76,
+    "question": "What is the primary purpose of version control systems?",
+    "options": ["Track changes in code", "Compile programs", "Execute programs", "Debug programs"],
+    "answer": "Track changes in code"
+  },
+  {
+    "id": 77,
+    "question": "Which algorithm is used for finding minimum spanning tree?",
+    "options": ["Kruskal's Algorithm", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Kruskal's Algorithm"
+  },
+  {
+    "id": 78,
+    "question": "What is the default port for SSH?",
+    "options": ["22", "80", "443", "21"],
+    "answer": "22"
+  },
+  {
+    "id": 79,
+    "question": "Which programming language is considered low-level?",
+    "options": ["Assembly", "Python", "Java", "JavaScript"],
+    "answer": "Assembly"
+  },
+  {
+    "id": 80,
+    "question": "What does CRUD stand for in database operations?",
+    "options": ["Create, Read, Update, Delete", "Create, Retrieve, Update, Delete", "Copy, Read, Update, Delete", "Create, Read, Upload, Delete"],
+    "answer": "Create, Read, Update, Delete"
+  },
+  {
+    "id": 81,
+    "question": "Which is not a network topology?",
+    "options": ["Circular", "Star", "Ring", "Bus"],
+    "answer": "Circular"
+  },
+  {
+    "id": 82,
+    "question": "What is the time complexity of insertion sort in best case?",
+    "options": ["O(n)", "O(n²)", "O(log n)", "O(1)"],
+    "answer": "O(n)"
+  },
+  {
+    "id": 83,
+    "question": "Which company developed the Python programming language?",
+    "options": ["Guido van Rossum", "Microsoft", "Google", "Apple"],
+    "answer": "Guido van Rossum"
+  },
+  {
+    "id": 84,
+    "question": "What does MAC address stand for?",
+    "options": ["Media Access Control", "Machine Access Control", "Memory Access Control", "Multiple Access Control"],
+    "answer": "Media Access Control"
+  },
+  {
+    "id": 85,
+    "question": "Which is not a JavaScript framework?",
+    "options": ["Django", "React", "Angular", "Vue"],
+    "answer": "Django"
+  },
+  {
+    "id": 86,
+    "question": "What is the primary function of a firewall?",
+    "options": ["Network security", "Data storage", "Program execution", "Memory management"],
+    "answer": "Network security"
+  },
+  {
+    "id": 87,
+    "question": "Which data structure is used in breadth-first search?",
+    "options": ["Queue", "Stack", "Array", "Linked List"],
+    "answer": "Queue"
+  },
+  {
+    "id": 88,
+    "question": "What is the binary representation of decimal 16?",
+    "options": ["10000", "1111", "10001", "11000"],
+    "answer": "10000"
+  },
+  {
+    "id": 89,
+    "question": "Which programming language is used for machine learning?",
+    "options": ["Python", "HTML", "CSS", "XML"],
+    "answer": "Python"
+  },
+  {
+    "id": 90,
+    "question": "What does DHCP stand for?",
+    "options": ["Dynamic Host Configuration Protocol", "Direct Host Configuration Protocol", "Dynamic Hardware Configuration Protocol", "Digital Host Configuration Protocol"],
+    "answer": "Dynamic Host Configuration Protocol"
+  },
+  {
+    "id": 91,
+    "question": "Which is not a relational database?",
+    "options": ["MongoDB", "MySQL", "PostgreSQL", "Oracle"],
+    "answer": "MongoDB"
+  },
+  {
+    "id": 92,
+    "question": "What is the maximum number of nodes in a binary tree of height 3?",
+    "options": ["15", "7", "8", "16"],
+    "answer": "15"
+  },
+  {
+    "id": 93,
+    "question": "Which protocol is connectionless?",
+    "options": ["UDP", "TCP", "HTTP", "FTP"],
+    "answer": "UDP"
+  },
+  {
+    "id": 94,
+    "question": "What does UML stand for?",
+    "options": ["Unified Modeling Language", "Universal Modeling Language", "Unique Modeling Language", "Updated Modeling Language"],
+    "answer": "Unified Modeling Language"
+  },
+  {
+    "id": 95,
+    "question": "Which is not a type of computer virus?",
+    "options": ["Firewall", "Trojan", "Worm", "Spyware"],
+    "answer": "Firewall"
+  },
+  {
+    "id": 96,
+    "question": "What is the primary purpose of caching?",
+    "options": ["Improve performance", "Increase storage", "Enhance security", "Reduce costs"],
+    "answer": "Improve performance"
+  },
+  {
+    "id": 97,
+    "question": "Which algorithm is used in depth-first search?",
+    "options": ["Stack-based approach", "Queue-based approach", "Array-based approach", "Hash-based approach"],
+    "answer": "Stack-based approach"
+  },
+  {
+    "id": 98,
+    "question": "What is the default port for FTP?",
+    "options": ["21", "80", "443", "22"],
+    "answer": "21"
+  },
+  {
+    "id": 99,
+    "question": "Which programming language is object-oriented?",
+    "options": ["C++", "C", "Assembly", "COBOL"],
+    "answer": "C++"
+  },
+  {
+    "id": 100,
+    "question": "What does RAID stand for?",
+    "options": ["Redundant Array of Independent Disks", "Random Array of Independent Disks", "Rapid Array of Independent Disks", "Reliable Array of Independent Disks"],
+    "answer": "Redundant Array of Independent Disks"
+  },
+  {
+    "id": 101,
+    "question": "Which is not a programming paradigm?",
+    "options": ["Debugging", "Object-Oriented", "Functional", "Procedural"],
+    "answer": "Debugging"
+  },
+  {
+    "id": 102,
+    "question": "What is the time complexity of hash table lookup in average case?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+    "answer": "O(1)"
+  },
+  {
+    "id": 103,
+    "question": "Which company created the Git version control system?",
+    "options": ["Linus Torvalds", "Microsoft", "Google", "GitHub"],
+    "answer": "Linus Torvalds"
+  },
+  {
+    "id": 104,
+    "question": "What does SSD stand for?",
+    "options": ["Solid State Drive", "Super Speed Drive", "System State Drive", "Secure State Drive"],
+    "answer": "Solid State Drive"
+  },
+  {
+    "id": 105,
+    "question": "Which is not a web browser?",
+    "options": ["Notepad", "Chrome", "Firefox", "Safari"],
+    "answer": "Notepad"
+  },
+  {
+    "id": 106,
+    "question": "What is the primary function of a router?",
+    "options": ["Route data between networks", "Store data", "Execute programs", "Display graphics"],
+    "answer": "Route data between networks"
+  },
+  {
+    "id": 107,
+    "question": "Which data structure is used in undo operations?",
+    "options": ["Stack", "Queue", "Tree", "Graph"],
+    "answer": "Stack"
+  },
+  {
+    "id": 108,
+    "question": "What is the hexadecimal representation of decimal 255?",
+    "options": ["FF", "FE", "100", "AA"],
+    "answer": "FF"
+  },
+  {
+    "id": 109,
+    "question": "Which programming language is interpreted?",
+    "options": ["Python", "C", "C++", "Assembly"],
+    "answer": "Python"
+  },
+  {
+    "id": 110,
+    "question": "What does NIC stand for?",
+    "options": ["Network Interface Card", "Network Information Center", "Network Internet Connection", "Network Input Controller"],
+    "answer": "Network Interface Card"
+  },
+  {
+    "id": 111,
+    "question": "Which is not a database normalization form?",
+    "options": ["4NF", "1NF", "2NF", "3NF"],
+    "answer": "4NF"
+  },
+  {
+    "id": 112,
+    "question": "What is the maximum depth of recursion typically limited by?",
+    "options": ["Stack size", "Heap size", "CPU speed", "Memory bandwidth"],
+    "answer": "Stack size"
+  },
+  {
+    "id": 113,
+    "question": "Which protocol is used for secure file transfer?",
+    "options": ["SFTP", "HTTP", "SMTP", "DNS"],
+    "answer": "SFTP"
+  },
+  {
+    "id": 114,
+    "question": "What does MVC stand for?",
+    "options": ["Model View Controller", "Multiple View Controller", "Main View Controller", "Master View Controller"],
+    "answer": "Model View Controller"
+  },
+  {
+    "id": 115,
+    "question": "Which is not an encryption algorithm?",
+    "options": ["Bubble Sort", "AES", "RSA", "DES"],
+    "answer": "Bubble Sort"
+  },
+  {
+    "id": 116,
+    "question": "What is the primary purpose of load balancing?",
+    "options": ["Distribute workload", "Store data", "Encrypt data", "Compress data"],
+    "answer": "Distribute workload"
+  },
+  {
+    "id": 117,
+    "question": "Which algorithm is used for pattern matching?",
+    "options": ["KMP Algorithm", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "KMP Algorithm"
+  },
+  {
+    "id": 118,
+    "question": "What is the default port for Telnet?",
+    "options": ["23", "80", "443", "21"],
+    "answer": "23"
+  },
+  {
+    "id": 119,
+    "question": "Which programming language is used for system programming?",
+    "options": ["C", "HTML", "CSS", "SQL"],
+    "answer": "C"
+  },
+  {
+    "id": 120,
+    "question": "What does BLOB stand for in databases?",
+    "options": ["Binary Large Object", "Basic Large Object", "Big Large Object", "Binary Long Object"],
+    "answer": "Binary Large Object"
+  },
+  {
+    "id": 121,
+    "question": "Which is not a type of join in SQL?",
+    "options": ["CROSS JOIN", "INNER JOIN", "LEFT JOIN", "RIGHT JOIN"],
+    "answer": "CROSS JOIN"
+  },
+  {
+    "id": 122,
+    "question": "What is the time complexity of accessing an element in an array?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+    "answer": "O(1)"
+  },
+  {
+    "id": 123,
+    "question": "Which company developed the Ruby programming language?",
+    "options": ["Yukihiro Matsumoto", "Microsoft", "Google", "Apple"],
+    "answer": "Yukihiro Matsumoto"
+  },
+  {
+    "id": 124,
+    "question": "What does CDN stand for?",
+    "options": ["Content Delivery Network", "Central Data Network", "Computer Data Network", "Cloud Data Network"],
+    "answer": "Content Delivery Network"
+  },
+  {
+    "id": 125,
+    "question": "Which is not a mobile operating system?",
+    "options": ["Windows XP", "iOS", "Android", "Windows Phone"],
+    "answer": "Windows XP"
+  },
+  {
+    "id": 126,
+    "question": "What is the primary function of a database trigger?",
+    "options": ["Execute automatically on events", "Store data", "Index data", "Backup data"],
+    "answer": "Execute automatically on events"
+  },
+  {
+    "id": 127,
+    "question": "Which data structure is best for implementing graph algorithms?",
+    "options": ["Adjacency List", "Stack", "Queue", "Array"],
+    "answer": "Adjacency List"
+  },
+  {
+    "id": 128,
+    "question": "What is the binary representation of decimal 32?",
+    "options": ["100000", "11111", "100001", "110000"],
+    "answer": "100000"
+  },
+  {
+    "id": 129,
+    "question": "Which programming language is used for statistical analysis?",
+    "options": ["R", "HTML", "CSS", "XML"],
+    "answer": "R"
+  },
+  {
+    "id": 130,
+    "question": "What does POP3 stand for?",
+    "options": ["Post Office Protocol 3", "Private Office Protocol 3", "Public Office Protocol 3", "Personal Office Protocol 3"],
+    "answer": "Post Office Protocol 3"
+  },
+  {
+    "id": 131,
+    "question": "Which is not a software development methodology?",
+    "options": ["Debugging", "Agile", "Waterfall", "Scrum"],
+    "answer": "Debugging"
+  },
+  {
+    "id": 132,
+    "question": "What is the primary purpose of data compression?",
+    "options": ["Reduce file size", "Increase security", "Improve performance", "Store more data"],
+    "answer": "Reduce file size"
+  },
+  {
+    "id": 133,
+    "question": "Which algorithm is used for topological sorting?",
+    "options": ["DFS", "BFS", "Binary Search", "Linear Search"],
+    "answer": "DFS"
+  },
+  {
+    "id": 134,
+    "question": "What is the default port for IMAP?",
+    "options": ["143", "80", "443", "25"],
+    "answer": "143"
+  },
+  {
+    "id": 135,
+    "question": "Which programming language is known for concurrent programming?",
+    "options": ["Go", "HTML", "CSS", "SQL"],
+    "answer": "Go"
+  },
+  {
+    "id": 136,
+    "question": "What does REST stand for?",
+    "options": ["Representational State Transfer", "Remote State Transfer", "Reliable State Transfer", "Rapid State Transfer"],
+    "answer": "Representational State Transfer"
+  },
+  {
+    "id": 137,
+    "question": "Which is not a type of computer port?",
+    "options": ["Ethernet", "USB", "HDMI", "VGA"],
+    "answer": "Ethernet"
+  },
+  {
+    "id": 138,
+    "question": "What is the time complexity of merge sort?",
+    "options": ["O(n log n)", "O(n)", "O(n²)", "O(log n)"],
+    "answer": "O(n log n)"
+  },
+  {
+    "id": 139,
+    "question": "Which company developed the Scala programming language?",
+    "options": ["EPFL", "Microsoft", "Google", "Apple"],
+    "answer": "EPFL"
+  },
+  {
+    "id": 140,
+    "question": "What does SOAP stand for?",
+    "options": ["Simple Object Access Protocol", "Secure Object Access Protocol", "Standard Object Access Protocol", "System Object Access Protocol"],
+    "answer": "Simple Object Access Protocol"
+  },
+  {
+    "id": 141,
+    "question": "Which is not a cloud computing service?",
+    "options": ["Firewall", "AWS", "Azure", "Google Cloud"],
+    "answer": "Firewall"
+  },
+  {
+    "id": 142,
+    "question": "What is the primary function of a database view?",
+    "options": ["Virtual table", "Store data", "Index data", "Backup data"],
+    "answer": "Virtual table"
+  },
+  {
+    "id": 143,
+    "question": "Which data structure is used in expression evaluation?",
+    "options": ["Stack", "Queue", "Tree", "Graph"],
+    "answer": "Stack"
+  },
+  {
+    "id": 144,
+    "question": "What is the octal representation of decimal 8?",
+    "options": ["10", "8", "11", "12"],
+    "answer": "10"
+  },
+  {
+    "id": 145,
+    "question": "Which programming language is used for blockchain development?",
+    "options": ["Solidity", "HTML", "CSS", "XML"],
+    "answer": "Solidity"
+  },
+  {
+    "id": 146,
+    "question": "What does IMAP stand for?",
+    "options": ["Internet Message Access Protocol", "Internal Message Access Protocol", "International Message Access Protocol", "Interactive Message Access Protocol"],
+    "answer": "Internet Message Access Protocol"
+  },
+  {
+    "id": 147,
+    "question": "Which is not a type of software license?",
+    "options": ["Debugging License", "GPL", "MIT", "Apache"],
+    "answer": "Debugging License"
+  },
+  {
+    "id": 148,
+    "question": "What is the primary purpose of garbage collection?",
+    "options": ["Memory management", "CPU optimization", "Disk cleanup", "Network optimization"],
+    "answer": "Memory management"
+  },
+  {
+    "id": 149,
+    "question": "Which algorithm is used for finding strongly connected components?",
+    "options": ["Tarjan's Algorithm", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Tarjan's Algorithm"
+  },
+  {
+    "id": 150,
+    "question": "What is the default port for DNS?",
+    "options": ["53", "80", "443", "25"],
+    "answer": "53"
+  },
+  {
+    "id": 151,
+    "question": "Which programming language is used for functional programming?",
+    "options": ["Haskell", "C", "Assembly", "COBOL"],
+    "answer": "Haskell"
+  },
+  {
+    "id": 152,
+    "question": "What does AJAX stand for?",
+    "options": ["Asynchronous JavaScript and XML", "Advanced JavaScript and XML", "Automatic JavaScript and XML", "Active JavaScript and XML"],
+    "answer": "Asynchronous JavaScript and XML"
+  },
+  {
+    "id": 153,
+    "question": "Which is not a type of malware?",
+    "options": ["Antivirus", "Virus", "Trojan", "Worm"],
+    "answer": "Antivirus"
+  },
+  {
+    "id": 154,
+    "question": "What is the time complexity of heap sort?",
+    "options": ["O(n log n)", "O(n)", "O(n²)", "O(log n)"],
+    "answer": "O(n log n)"
+  },
+  {
+    "id": 155,
+    "question": "Which company developed the Rust programming language?",
+    "options": ["Mozilla", "Microsoft", "Google", "Apple"],
+    "answer": "Mozilla"
+  },
+  {
+    "id": 156,
+    "question": "What does NoSQL stand for?",
+    "options": ["Not Only SQL", "No SQL", "New SQL", "Non SQL"],
+    "answer": "Not Only SQL"
+  },
+  {
+    "id": 157,
+    "question": "Which is not a type of network cable?",
+    "options": ["Bluetooth", "Ethernet", "Coaxial", "Fiber Optic"],
+    "answer": "Bluetooth"
+  },
+  {
+    "id": 158,
+    "question": "What is the primary function of a database schema?",
+    "options": ["Define structure", "Store data", "Execute queries", "Backup data"],
+    "answer": "Define structure"
+  },
+  {
+    "id": 159,
+    "question": "Which data structure is used in Dijkstra's algorithm?",
+    "options": ["Priority Queue", "Stack", "Array", "Linked List"],
+    "answer": "Priority Queue"
+  },
+  {
+    "id": 160,
+    "question": "What is the binary representation of decimal 64?",
+    "options": ["1000000", "111111", "1000001", "1100000"],
+    "answer": "1000000"
+  },
+  {
+    "id": 161,
+    "question": "Which programming language is used for game development?",
+    "options": ["C#", "HTML", "CSS", "SQL"],
+    "answer": "C#"
+  },
+  {
+    "id": 162,
+    "question": "What does LDAP stand for?",
+    "options": ["Lightweight Directory Access Protocol", "Local Directory Access Protocol", "Large Directory Access Protocol", "Limited Directory Access Protocol"],
+    "answer": "Lightweight Directory Access Protocol"
+  },
+  {
+    "id": 163,
+    "question": "Which is not a type of software testing?",
+    "options": ["Compilation Testing", "Black Box Testing", "White Box Testing", "Gray Box Testing"],
+    "answer": "Compilation Testing"
+  },
+  {
+    "id": 164,
+    "question": "What is the primary purpose of data mining?",
+    "options": ["Extract patterns", "Store data", "Backup data", "Compress data"],
+    "answer": "Extract patterns"
+  },
+  {
+    "id": 165,
+    "question": "Which algorithm is used for maximum flow problems?",
+    "options": ["Ford-Fulkerson", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Ford-Fulkerson"
+  },
+  {
+    "id": 166,
+    "question": "What is the default port for SNMP?",
+    "options": ["161", "80", "443", "25"],
+    "answer": "161"
+  },
+  {
+    "id": 167,
+    "question": "Which programming language is used for scientific computing?",
+    "options": ["MATLAB", "HTML", "CSS", "XML"],
+    "answer": "MATLAB"
+  },
+  {
+    "id": 168,
+    "question": "What does RPC stand for?",
+    "options": ["Remote Procedure Call", "Rapid Procedure Call", "Reliable Procedure Call", "Real Procedure Call"],
+    "answer": "Remote Procedure Call"
+  },
+  {
+    "id": 169,
+    "question": "Which is not a type of database?",
+    "options": ["Compiler", "Relational", "NoSQL", "Graph"],
+    "answer": "Compiler"
+  },
+  {
+    "id": 170,
+    "question": "What is the time complexity of selection sort?",
+    "options": ["O(n²)", "O(n)", "O(log n)", "O(n log n)"],
+    "answer": "O(n²)"
+  },
+  {
+    "id": 171,
+    "question": "Which company developed the Kotlin programming language?",
+    "options": ["JetBrains", "Microsoft", "Google", "Apple"],
+    "answer": "JetBrains"
+  },
+  {
+    "id": 172,
+    "question": "What does P2P stand for?",
+    "options": ["Peer-to-Peer", "Point-to-Point", "Port-to-Port", "Process-to-Process"],
+    "answer": "Peer-to-Peer"
+  },
+  {
+    "id": 173,
+    "question": "Which is not a virtualization technology?",
+    "options": ["Firewall", "VMware", "VirtualBox", "Hyper-V"],
+    "answer": "Firewall"
+  },
+  {
+    "id": 174,
+    "question": "What is the primary function of a hash function?",
+    "options": ["Map data to fixed size", "Sort data", "Compress data", "Encrypt data"],
+    "answer": "Map data to fixed size"
+  },
+  {
+    "id": 175,
+    "question": "Which data structure is used in A* algorithm?",
+    "options": ["Priority Queue", "Stack", "Array", "Linked List"],
+    "answer": "Priority Queue"
+  },
+  {
+    "id": 176,
+    "question": "What is the hexadecimal representation of decimal 16?",
+    "options": ["10", "F", "11", "A"],
+    "answer": "10"
+  },
+  {
+    "id": 177,
+    "question": "Which programming language is used for web scraping?",
+    "options": ["Python", "HTML", "CSS", "XML"],
+    "answer": "Python"
+  },
+  {
+    "id": 178,
+    "question": "What does MIME stand for?",
+    "options": ["Multipurpose Internet Mail Extensions", "Multiple Internet Mail Extensions", "Modern Internet Mail Extensions", "Main Internet Mail Extensions"],
+    "answer": "Multipurpose Internet Mail Extensions"
+  },
+  {
+    "id": 179,
+    "question": "Which is not a type of computer architecture?",
+    "options": ["Debugging", "Von Neumann", "Harvard", "RISC"],
+    "answer": "Debugging"
+  },
+  {
+    "id": 180,
+    "question": "What is the primary purpose of unit testing?",
+    "options": ["Test individual components", "Test entire system", "Test user interface", "Test database"],
+    "answer": "Test individual components"
+  },
+  {
+    "id": 181,
+    "question": "Which algorithm is used for string matching?",
+    "options": ["Boyer-Moore", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Boyer-Moore"
+  },
+  {
+    "id": 182,
+    "question": "What is the default port for NTP?",
+    "options": ["123", "80", "443", "25"],
+    "answer": "123"
+  },
+  {
+    "id": 183,
+    "question": "Which programming language is used for automation?",
+    "options": ["Python", "HTML", "CSS", "SQL"],
+    "answer": "Python"
+  },
+  {
+    "id": 184,
+    "question": "What does SaaS stand for?",
+    "options": ["Software as a Service", "System as a Service", "Storage as a Service", "Security as a Service"],
+    "answer": "Software as a Service"
+  },
+  {
+    "id": 185,
+    "question": "Which is not a type of join in database?",
+    "options": ["UNION JOIN", "INNER JOIN", "LEFT JOIN", "RIGHT JOIN"],
+    "answer": "UNION JOIN"
+  },
+  {
+    "id": 186,
+    "question": "What is the time complexity of counting sort?",
+    "options": ["O(n + k)", "O(n)", "O(n²)", "O(log n)"],
+    "answer": "O(n + k)"
+  },
+  {
+    "id": 187,
+    "question": "Which company developed the Swift programming language?",
+    "options": ["Apple", "Microsoft", "Google", "Facebook"],
+    "answer": "Apple"
+  },
+  {
+    "id": 188,
+    "question": "What does IoT stand for?",
+    "options": ["Internet of Things", "Internet of Technology", "Internal of Things", "International of Things"],
+    "answer": "Internet of Things"
+  },
+  {
+    "id": 189,
+    "question": "Which is not a type of memory?",
+    "options": ["CPU", "RAM", "ROM", "Flash"],
+    "answer": "CPU"
+  },
+  {
+    "id": 190,
+    "question": "What is the primary function of a compiler optimization?",
+    "options": ["Improve code efficiency", "Debug code", "Format code", "Document code"],
+    "answer": "Improve code efficiency"
+  },
+  {
+    "id": 191,
+    "question": "Which data structure is used in backtracking algorithms?",
+    "options": ["Stack", "Queue", "Array", "Hash Table"],
+    "answer": "Stack"
+  },
+  {
+    "id": 192,
+    "question": "What is the binary representation of decimal 128?",
+    "options": ["10000000", "1111111", "10000001", "11000000"],
+    "answer": "10000000"
+  },
+  {
+    "id": 193,
+    "question": "Which programming language is used for DevOps?",
+    "options": ["Bash", "HTML", "CSS", "XML"],
+    "answer": "Bash"
+  },
+  {
+    "id": 194,
+    "question": "What does ETL stand for?",
+    "options": ["Extract, Transform, Load", "Execute, Transform, Load", "Export, Transform, Load", "Evaluate, Transform, Load"],
+    "answer": "Extract, Transform, Load"
+  },
+  {
+    "id": 195,
+    "question": "Which is not a type of software architecture?",
+    "options": ["Debugging Architecture", "Microservices", "Monolithic", "Service-Oriented"],
+    "answer": "Debugging Architecture"
+  },
+  {
+    "id": 196,
+    "question": "What is the primary purpose of load testing?",
+    "options": ["Test system performance", "Test functionality", "Test security", "Test usability"],
+    "answer": "Test system performance"
+  },
+  {
+    "id": 197,
+    "question": "Which algorithm is used for graph coloring?",
+    "options": ["Greedy Algorithm", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Greedy Algorithm"
+  },
+  {
+    "id": 198,
+    "question": "What is the default port for HTTPS over HTTP/2?",
+    "options": ["443", "80", "8080", "8443"],
+    "answer": "443"
+  },
+  {
+    "id": 199,
+    "question": "Which programming language is used for embedded systems?",
+    "options": ["C", "HTML", "CSS", "SQL"],
+    "answer": "C"
+  },
+  {
+    "id": 200,
+    "question": "What does CDN cache primarily?",
+    "options": ["Static content", "Dynamic content", "Database queries", "User sessions"],
+    "answer": "Static content"
+  },
+  {
+    "id": 201,
+    "question": "Which is not a type of computer graphics?",
+    "options": ["Debugging Graphics", "2D Graphics", "3D Graphics", "Vector Graphics"],
+    "answer": "Debugging Graphics"
+  },
+  {
+    "id": 202,
+    "question": "What is the time complexity of radix sort?",
+    "options": ["O(d * n)", "O(n)", "O(n²)", "O(log n)"],
+    "answer": "O(d * n)"
+  },
+  {
+    "id": 203,
+    "question": "Which company developed the TypeScript programming language?",
+    "options": ["Microsoft", "Google", "Apple", "Facebook"],
+    "answer": "Microsoft"
+  },
+  {
+    "id": 204,
+    "question": "What does AI stand for?",
+    "options": ["Artificial Intelligence", "Automated Intelligence", "Advanced Intelligence", "Applied Intelligence"],
+    "answer": "Artificial Intelligence"
+  },
+  {
+    "id": 205,
+    "question": "Which is not a type of software engineering process?",
+    "options": ["Debugging Process", "Requirements Engineering", "Design Process", "Testing Process"],
+    "answer": "Debugging Process"
+  },
+  {
+    "id": 206,
+    "question": "What is the primary function of middleware?",
+    "options": ["Connect different systems", "Store data", "Execute programs", "Display graphics"],
+    "answer": "Connect different systems"
+  },
+  {
+    "id": 207,
+    "question": "Which data structure is used in minimum spanning tree algorithms?",
+    "options": ["Disjoint Set", "Stack", "Queue", "Array"],
+    "answer": "Disjoint Set"
+  },
+  {
+    "id": 208,
+    "question": "What is the octal representation of decimal 16?",
+    "options": ["20", "16", "18", "22"],
+    "answer": "20"
+  },
+  {
+    "id": 209,
+    "question": "Which programming language is used for natural language processing?",
+    "options": ["Python", "HTML", "CSS", "XML"],
+    "answer": "Python"
+  },
+  {
+    "id": 210,
+    "question": "What does ML stand for in computing?",
+    "options": ["Machine Learning", "Markup Language", "Memory Location", "Multiple Logic"],
+    "answer": "Machine Learning"
+  },
+  {
+    "id": 211,
+    "question": "Which is not a type of software metric?",
+    "options": ["Debugging Metric", "Complexity Metric", "Quality Metric", "Performance Metric"],
+    "answer": "Debugging Metric"
+  },
+  {
+    "id": 212,
+    "question": "What is the primary purpose of stress testing?",
+    "options": ["Test beyond normal limits", "Test functionality", "Test security", "Test usability"],
+    "answer": "Test beyond normal limits"
+  },
+  {
+    "id": 213,
+    "question": "Which algorithm is used for primality testing?",
+    "options": ["Miller-Rabin", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Miller-Rabin"
+  },
+  {
+    "id": 214,
+    "question": "What is the default port for LDAP over SSL?",
+    "options": ["636", "389", "443", "80"],
+    "answer": "636"
+  },
+  {
+    "id": 215,
+    "question": "Which programming language is used for quantum computing?",
+    "options": ["Q#", "HTML", "CSS", "XML"],
+    "answer": "Q#"
+  },
+  {
+    "id": 216,
+    "question": "What does DL stand for in computing?",
+    "options": ["Deep Learning", "Data Link", "Direct Link", "Dynamic Loading"],
+    "answer": "Deep Learning"
+  },
+  {
+    "id": 217,
+    "question": "Which is not a type of software documentation?",
+    "options": ["Debugging Documentation", "User Documentation", "Technical Documentation", "API Documentation"],
+    "answer": "Debugging Documentation"
+  },
+  {
+    "id": 218,
+    "question": "What is the time complexity of bucket sort in average case?",
+    "options": ["O(n + k)", "O(n)", "O(n²)", "O(log n)"],
+    "answer": "O(n + k)"
+  },
+  {
+    "id": 219,
+    "question": "Which company developed the Dart programming language?",
+    "options": ["Google", "Microsoft", "Apple", "Facebook"],
+    "answer": "Google"
+  },
+  {
+    "id": 220,
+    "question": "What does AR stand for?",
+    "options": ["Augmented Reality", "Automated Reality", "Advanced Reality", "Applied Reality"],
+    "answer": "Augmented Reality"
+  },
+  {
+    "id": 221,
+    "question": "Which is not a type of computer vision task?",
+    "options": ["Debugging Vision", "Object Detection", "Image Classification", "Facial Recognition"],
+    "answer": "Debugging Vision"
+  },
+  {
+    "id": 222,
+    "question": "What is the primary function of a load balancer?",
+    "options": ["Distribute incoming requests", "Store data", "Execute programs", "Display graphics"],
+    "answer": "Distribute incoming requests"
+  },
+  {
+    "id": 223,
+    "question": "Which data structure is used in Union-Find algorithms?",
+    "options": ["Disjoint Set", "Stack", "Queue", "Array"],
+    "answer": "Disjoint Set"
+  },
+  {
+    "id": 224,
+    "question": "What is the binary representation of decimal 256?",
+    "options": ["100000000", "11111111", "100000001", "110000000"],
+    "answer": "100000000"
+  },
+  {
+    "id": 225,
+    "question": "Which programming language is used for microservices?",
+    "options": ["Go", "HTML", "CSS", "SQL"],
+    "answer": "Go"
+  },
+  {
+    "id": 226,
+    "question": "What does VR stand for?",
+    "options": ["Virtual Reality", "Visual Reality", "Video Reality", "Variable Reality"],
+    "answer": "Virtual Reality"
+  },
+  {
+    "id": 227,
+    "question": "Which is not a type of software requirement?",
+    "options": ["Debugging Requirement", "Functional Requirement", "Non-functional Requirement", "Business Requirement"],
+    "answer": "Debugging Requirement"
+  },
+  {
+    "id": 228,
+    "question": "What is the primary purpose of regression testing?",
+    "options": ["Test after changes", "Test functionality", "Test security", "Test usability"],
+    "answer": "Test after changes"
+  },
+  {
+    "id": 229,
+    "question": "Which algorithm is used for finding articulation points?",
+    "options": ["Tarjan's Algorithm", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Tarjan's Algorithm"
+  },
+  {
+    "id": 230,
+    "question": "What is the default port for MySQL?",
+    "options": ["3306", "80", "443", "22"],
+    "answer": "3306"
+  },
+  {
+    "id": 231,
+    "question": "Which programming language is used for containerization?",
+    "options": ["Go", "HTML", "CSS", "XML"],
+    "answer": "Go"
+  },
+  {
+    "id": 232,
+    "question": "What does CI/CD stand for?",
+    "options": ["Continuous Integration/Continuous Deployment", "Central Integration/Central Deployment", "Computer Integration/Computer Deployment", "Cloud Integration/Cloud Deployment"],
+    "answer": "Continuous Integration/Continuous Deployment"
+  },
+  {
+    "id": 233,
+    "question": "Which is not a type of software pattern?",
+    "options": ["Debugging Pattern", "Design Pattern", "Architectural Pattern", "Behavioral Pattern"],
+    "answer": "Debugging Pattern"
+  },
+  {
+    "id": 234,
+    "question": "What is the time complexity of shell sort in best case?",
+    "options": ["O(n log n)", "O(n)", "O(n²)", "O(log n)"],
+    "answer": "O(n log n)"
+  },
+  {
+    "id": 235,
+    "question": "Which company developed the Julia programming language?",
+    "options": ["MIT", "Microsoft", "Google", "Apple"],
+    "answer": "MIT"
+  },
+  {
+    "id": 236,
+    "question": "What does NLP stand for?",
+    "options": ["Natural Language Processing", "Network Layer Protocol", "New Language Programming", "Neural Language Processing"],
+    "answer": "Natural Language Processing"
+  },
+  {
+    "id": 237,
+    "question": "Which is not a type of software maintenance?",
+    "options": ["Debugging Maintenance", "Corrective Maintenance", "Adaptive Maintenance", "Perfective Maintenance"],
+    "answer": "Debugging Maintenance"
+  },
+  {
+    "id": 238,
+    "question": "What is the primary function of a message queue?",
+    "options": ["Asynchronous communication", "Store data", "Execute programs", "Display graphics"],
+    "answer": "Asynchronous communication"
+  },
+  {
+    "id": 239,
+    "question": "Which data structure is used in Prim's algorithm?",
+    "options": ["Priority Queue", "Stack", "Queue", "Array"],
+    "answer": "Priority Queue"
+  },
+  {
+    "id": 240,
+    "question": "What is the hexadecimal representation of decimal 32?",
+    "options": ["20", "1F", "21", "2A"],
+    "answer": "20"
+  },
+  {
+    "id": 241,
+    "question": "Which programming language is used for blockchain smart contracts?",
+    "options": ["Solidity", "HTML", "CSS", "XML"],
+    "answer": "Solidity"
+  },
+  {
+    "id": 242,
+    "question": "What does DDD stand for in software engineering?",
+    "options": ["Domain-Driven Design", "Data-Driven Design", "Debug-Driven Design", "Dynamic-Driven Design"],
+    "answer": "Domain-Driven Design"
+  },
+  {
+    "id": 243,
+    "question": "Which is not a type of software architecture pattern?",
+    "options": ["Debugging Pattern", "MVC", "MVP", "MVVM"],
+    "answer": "Debugging Pattern"
+  },
+  {
+    "id": 244,
+    "question": "What is the primary purpose of integration testing?",
+    "options": ["Test module interactions", "Test individual components", "Test entire system", "Test user interface"],
+    "answer": "Test module interactions"
+  },
+  {
+    "id": 245,
+    "question": "Which algorithm is used for cycle detection in graphs?",
+    "options": ["DFS", "BFS", "Binary Search", "Linear Search"],
+    "answer": "DFS"
+  },
+  {
+    "id": 246,
+    "question": "What is the default port for PostgreSQL?",
+    "options": ["5432", "3306", "1433", "1521"],
+    "answer": "5432"
+  },
+  {
+    "id": 247,
+    "question": "Which programming language is used for serverless computing?",
+    "options": ["Node.js", "HTML", "CSS", "SQL"],
+    "answer": "Node.js"
+  },
+  {
+    "id": 248,
+    "question": "What does TDD stand for?",
+    "options": ["Test-Driven Development", "Technology-Driven Development", "Time-Driven Development", "Task-Driven Development"],
+    "answer": "Test-Driven Development"
+  },
+  {
+    "id": 249,
+    "question": "Which is not a type of software quality attribute?",
+    "options": ["Debugging Quality", "Reliability", "Usability", "Performance"],
+    "answer": "Debugging Quality"
+  },
+  {
+    "id": 250,
+    "question": "What is the time complexity of Tim sort in average case?",
+    "options": ["O(n log n)", "O(n)", "O(n²)", "O(log n)"],
+    "answer": "O(n log n)"
+  },
+  {
+    "id": 251,
+    "question": "Which company developed the Elixir programming language?",
+    "options": ["José Valim", "Microsoft", "Google", "Apple"],
+    "answer": "José Valim"
+  },
+  {
+    "id": 252,
+    "question": "What does CV stand for in computer vision?",
+    "options": ["Computer Vision", "Central Vision", "Cloud Vision", "Continuous Vision"],
+    "answer": "Computer Vision"
+  },
+  {
+    "id": 253,
+    "question": "Which is not a type of software development model?",
+    "options": ["Debugging Model", "Waterfall Model", "Agile Model", "Spiral Model"],
+    "answer": "Debugging Model"
+  },
+  {
+    "id": 254,
+    "question": "What is the primary function of a reverse proxy?",
+    "options": ["Forward requests to servers", "Store data", "Execute programs", "Display graphics"],
+    "answer": "Forward requests to servers"
+  },
+  {
+    "id": 255,
+    "question": "Which data structure is used in Floyd-Warshall algorithm?",
+    "options": ["2D Array", "Stack", "Queue", "Linked List"],
+    "answer": "2D Array"
+  },
+  {
+    "id": 256,
+    "question": "What is the binary representation of decimal 512?",
+    "options": ["1000000000", "111111111", "1000000001", "1100000000"],
+    "answer": "1000000000"
+  },
+  {
+    "id": 257,
+    "question": "Which programming language is used for big data processing?",
+    "options": ["Scala", "HTML", "CSS", "XML"],
+    "answer": "Scala"
+  },
+  {
+    "id": 258,
+    "question": "What does GPU computing primarily accelerate?",
+    "options": ["Parallel processing", "Sequential processing", "Memory access", "Disk I/O"],
+    "answer": "Parallel processing"
+  },
+  {
+    "id": 259,
+    "question": "Which is not a type of computer network?",
+    "options": ["Debugging Network", "LAN", "WAN", "MAN"],
+    "answer": "Debugging Network"
+  },
+  {
+    "id": 260,
+    "question": "What is the primary purpose of smoke testing?",
+    "options": ["Basic functionality check", "Performance testing", "Security testing", "Usability testing"],
+    "answer": "Basic functionality check"
+  },
+  {
+    "id": 261,
+    "question": "Which algorithm is used for bipartite matching?",
+    "options": ["Hungarian Algorithm", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Hungarian Algorithm"
+  },
+  {
+    "id": 262,
+    "question": "What is the default port for MongoDB?",
+    "options": ["27017", "3306", "5432", "1433"],
+    "answer": "27017"
+  },
+  {
+    "id": 263,
+    "question": "Which programming language is used for cross-platform mobile development?",
+    "options": ["Flutter/Dart", "HTML", "CSS", "SQL"],
+    "answer": "Flutter/Dart"
+  },
+  {
+    "id": 264,
+    "question": "What does BDD stand for?",
+    "options": ["Behavior-Driven Development", "Bug-Driven Development", "Business-Driven Development", "Binary-Driven Development"],
+    "answer": "Behavior-Driven Development"
+  },
+  {
+    "id": 265,
+    "question": "Which is not a type of software architecture style?",
+    "options": ["Debugging Style", "Layered", "Event-Driven", "Component-Based"],
+    "answer": "Debugging Style"
+  },
+  {
+    "id": 266,
+    "question": "What is the time complexity of cocktail sort in worst case?",
+    "options": ["O(n²)", "O(n)", "O(log n)", "O(n log n)"],
+    "answer": "O(n²)"
+  },
+  {
+    "id": 267,
+    "question": "Which company developed the Clojure programming language?",
+    "options": ["Rich Hickey", "Microsoft", "Google", "Apple"],
+    "answer": "Rich Hickey"
+  },
+  {
+    "id": 268,
+    "question": "What does HPC stand for?",
+    "options": ["High Performance Computing", "High Power Computing", "Hybrid Performance Computing", "Hardware Performance Computing"],
+    "answer": "High Performance Computing"
+  },
+  {
+    "id": 269,
+    "question": "Which is not a type of software deployment strategy?",
+    "options": ["Debugging Deployment", "Blue-Green Deployment", "Canary Deployment", "Rolling Deployment"],
+    "answer": "Debugging Deployment"
+  },
+  {
+    "id": 270,
+    "question": "What is the primary function of a content delivery network?",
+    "options": ["Cache and distribute content", "Store data", "Execute programs", "Debug applications"],
+    "answer": "Cache and distribute content"
+  },
+  {
+    "id": 271,
+    "question": "Which data structure is used in Kruskal's algorithm?",
+    "options": ["Disjoint Set Union", "Stack", "Queue", "Array"],
+    "answer": "Disjoint Set Union"
+  },
+  {
+    "id": 272,
+    "question": "What is the octal representation of decimal 64?",
+    "options": ["100", "64", "80", "77"],
+    "answer": "100"
+  },
+  {
+    "id": 273,
+    "question": "Which programming language is used for real-time systems?",
+    "options": ["C/C++", "HTML", "CSS", "XML"],
+    "answer": "C/C++"
+  },
+  {
+    "id": 274,
+    "question": "What does SOLID stand for in software engineering?",
+    "options": ["Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion", "Software Object Logic Interface Design", "System Object Lifecycle Integration Design", "Structured Object Language Interface Development"],
+    "answer": "Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion"
+  },
+  {
+    "id": 275,
+    "question": "Which is not a type of software metric?",
+    "options": ["Debugging Metric", "Halstead Metrics", "Cyclomatic Complexity", "Lines of Code"],
+    "answer": "Debugging Metric"
+  },
+  {
+    "id": 276,
+    "question": "What is the primary purpose of mutation testing?",
+    "options": ["Test quality of tests", "Test functionality", "Test performance", "Test security"],
+    "answer": "Test quality of tests"
+  },
+  {
+    "id": 277,
+    "question": "Which algorithm is used for finding bridges in a graph?",
+    "options": ["Tarjan's Bridge Algorithm", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Tarjan's Bridge Algorithm"
+  },
+  {
+    "id": 278,
+    "question": "What is the default port for Redis?",
+    "options": ["6379", "3306", "5432", "27017"],
+    "answer": "6379"
+  },
+  {
+    "id": 279,
+    "question": "Which programming language is used for system administration?",
+    "options": ["PowerShell", "HTML", "CSS", "SQL"],
+    "answer": "PowerShell"
+  },
+  {
+    "id": 280,
+    "question": "What does YAGNI stand for in software development?",
+    "options": ["You Aren't Gonna Need It", "Yet Another Generic Network Interface", "Young Agile Generic Network Integration", "Your Application Gets New Intelligence"],
+    "answer": "You Aren't Gonna Need It"
+  },
+  {
+    "id": 281,
+    "question": "Which is not a type of software refactoring?",
+    "options": ["Debugging Refactoring", "Extract Method", "Rename Variable", "Move Method"],
+    "answer": "Debugging Refactoring"
+  },
+  {
+    "id": 282,
+    "question": "What is the time complexity of gnome sort in worst case?",
+    "options": ["O(n²)", "O(n)", "O(log n)", "O(n log n)"],
+    "answer": "O(n²)"
+  },
+  {
+    "id": 283,
+    "question": "Which company developed the F# programming language?",
+    "options": ["Microsoft Research", "Google", "Apple", "Facebook"],
+    "answer": "Microsoft Research"
+  },
+  {
+    "id": 284,
+    "question": "What does Edge Computing primarily focus on?",
+    "options": ["Processing data near source", "Cloud processing", "Centralized processing", "Batch processing"],
+    "answer": "Processing data near source"
+  },
+  {
+    "id": 285,
+    "question": "Which is not a type of software development lifecycle?",
+    "options": ["Debugging Lifecycle", "SDLC", "DevOps", "Lean"],
+    "answer": "Debugging Lifecycle"
+  },
+  {
+    "id": 286,
+    "question": "What is the primary function of a service mesh?",
+    "options": ["Manage service communication", "Store data", "Execute programs", "Debug applications"],
+    "answer": "Manage service communication"
+  },
+  {
+    "id": 287,
+    "question": "Which data structure is used in Bellman-Ford algorithm?",
+    "options": ["Array", "Stack", "Queue", "Hash Table"],
+    "answer": "Array"
+  },
+  {
+    "id": 288,
+    "question": "What is the hexadecimal representation of decimal 64?",
+    "options": ["40", "3F", "41", "4A"],
+    "answer": "40"
+  },
+  {
+    "id": 289,
+    "question": "Which programming language is used for financial systems?",
+    "options": ["COBOL", "HTML", "CSS", "XML"],
+    "answer": "COBOL"
+  },
+  {
+    "id": 290,
+    "question": "What does DRY stand for in programming?",
+    "options": ["Don't Repeat Yourself", "Dynamic Resource Yielding", "Data Repository Yielding", "Debug Runtime Yielding"],
+    "answer": "Don't Repeat Yourself"
+  },
+  {
+    "id": 291,
+    "question": "Which is not a type of software code review?",
+    "options": ["Debugging Review", "Pair Programming", "Formal Inspection", "Walkthrough"],
+    "answer": "Debugging Review"
+  },
+  {
+    "id": 292,
+    "question": "What is the primary purpose of property-based testing?",
+    "options": ["Test with generated inputs", "Test specific cases", "Test performance", "Test security"],
+    "answer": "Test with generated inputs"
+  },
+  {
+    "id": 293,
+    "question": "Which algorithm is used for network flow problems?",
+    "options": ["Max-Flow Min-Cut", "Binary Search", "Bubble Sort", "Linear Search"],
+    "answer": "Max-Flow Min-Cut"
+  },
+  {
+    "id": 294,
+    "question": "What is the default port for Apache Kafka?",
+    "options": ["9092", "3306", "5432", "27017"],
+    "answer": "9092"
+  },
+  {
+    "id": 295,
+    "question": "Which programming language is used for concurrent web servers?",
+    "options": ["Erlang", "HTML", "CSS", "SQL"],
+    "answer": "Erlang"
+  },
+  {
+    "id": 296,
+    "question": "What does KISS stand for in software design?",
+    "options": ["Keep It Simple, Stupid", "Keep It Secure, Safe", "Keep It Structured, Stable", "Keep It Systematic, Scalable"],
+    "answer": "Keep It Simple, Stupid"
+  },
+  {
+    "id": 297,
+    "question": "Which is not a type of software complexity measure?",
+    "options": ["Debugging Complexity", "Time Complexity", "Space Complexity", "Computational Complexity"],
+    "answer": "Debugging Complexity"
+  },
+  {
+    "id": 298,
+    "question": "What is the time complexity of pancake sort in worst case?",
+    "options": ["O(n²)", "O(n)", "O(log n)", "O(n log n)"],
+    "answer": "O(n²)"
+  },
+  {
+    "id": 299,
+    "question": "Which company developed the Nim programming language?",
+    "options": ["Andreas Rumpf", "Microsoft", "Google", "Apple"],
+    "answer": "Andreas Rumpf"
+  },
+  {
+    "id": 300,
+    "question": "What does Quantum Computing use as its basic unit of information?",
+    "options": ["Qubit", "Bit", "Byte", "Nibble"],
+    "answer": "Qubit"
+  }
+]

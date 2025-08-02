@@ -1,0 +1,135 @@
+/* Add these confetti styles to your QuizPage.css file */
+
+/* Confetti Animation Keyframes */
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100vh) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes confetti-shake {
+  0%, 100% { transform: translateX(0px); }
+  25% { transform: translateX(-2px); }
+  75% { transform: translateX(2px); }
+}
+
+/* Confetti Container */
+.confetti-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+/* Individual Confetti Pieces */
+.confetti-piece {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  animation: confetti-fall 3s linear infinite;
+}
+
+/* Different confetti shapes */
+.confetti-piece.square {
+  border-radius: 0;
+}
+
+.confetti-piece.circle {
+  border-radius: 50%;
+}
+
+.confetti-piece.triangle {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 8px solid;
+}
+
+/* Confetti Colors */
+.confetti-piece.red { background-color: #ff6b6b; }
+.confetti-piece.blue { background-color: #4ecdc4; }
+.confetti-piece.yellow { background-color: #feca57; }
+.confetti-piece.green { background-color: #96ceb4; }
+.confetti-piece.purple { background-color: #a29bfe; }
+.confetti-piece.pink { background-color: #fd79a8; }
+.confetti-piece.orange { background-color: #ff9f43; }
+.confetti-piece.cyan { background-color: #00d2d3; }
+
+/* Enhanced celebration styles for results page */
+.celebration-text {
+  animation: celebration-bounce 0.6s ease-out;
+}
+
+@keyframes celebration-bounce {
+  0% {
+    transform: scale(0.3) rotate(-10deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1) rotate(5deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+/* Floating animation for trophy */
+.trophy-float {
+  animation: trophy-float 3s ease-in-out infinite;
+}
+
+@keyframes trophy-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+/* Glowing effect for high scores */
+.score-glow {
+  text-shadow: 0 0 20px currentColor;
+  animation: score-glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes score-glow {
+  from {
+    text-shadow: 0 0 20px currentColor;
+  }
+  to {
+    text-shadow: 0 0 30px currentColor, 0 0 40px currentColor;
+  }
+}
+
+/* Particle trail effect */
+.particle-trail {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: white;
+  border-radius: 50%;
+  animation: particle-trail 1s ease-out infinite;
+}
+
+@keyframes particle-trail {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0) translateY(20px);
+  }
+}
